@@ -1,5 +1,1154 @@
 [
   {
+    "semaine_du": "2026-11-01",
+    "menus": [
+      {
+        "jour": "Lundi",
+        "moment": "midi",
+        "plat": "Wrap au poulet grillé, avocat et salade",
+        "description": "Des wraps garnis de poulet grillé émincé, d'avocat écrasé, de tomates et de laitue, relevés d'une sauce yaourt-citron.",
+        "temps_minutes": 20,
+        "ingredients": [
+          {
+            "nom": "tortillas de blé",
+            "quantite": "4 grandes"
+          },
+          {
+            "nom": "filets de poulet",
+            "quantite": "500 g"
+          },
+          {
+            "nom": "avocats",
+            "quantite": "2"
+          },
+          {
+            "nom": "tomates",
+            "quantite": "2"
+          },
+          {
+            "nom": "laitue",
+            "quantite": "1/2 tête"
+          },
+          {
+            "nom": "yaourt nature",
+            "quantite": "2"
+          },
+          {
+            "nom": "jus de citron",
+            "quantite": "1 citron"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "2 cuillères à soupe"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "selon goût"
+          }
+        ],
+        "etapes": [
+          "Griller les filets de poulet assaisonnés dans une poêle avec l'huile d'olive, puis les émincer en lamelles.",
+          "Écraser les avocats avec le jus de citron, sel et poivre pour faire un guacamole rapide.",
+          "Mélanger le yaourt avec un filet de citron, sel et poivre pour la sauce.",
+          "Garnir chaque tortilla de guacamole, poulet, tomates coupées en dés et feuilles de laitue, puis rouler et servir."
+        ]
+      },
+      {
+        "jour": "Lundi",
+        "moment": "soir",
+        "plat": "Pavé de saumon laqué au soja et miel, wok de légumes et nouilles soba",
+        "description": "Des pavés de saumon glacés au soja et au miel, accompagnés de nouilles soba et d'un wok de légumes croquants.",
+        "temps_minutes": 35,
+        "ingredients": [
+          {
+            "nom": "pavés de saumon",
+            "quantite": "4 (environ 150 g chacun)"
+          },
+          {
+            "nom": "nouilles soba",
+            "quantite": "300 g"
+          },
+          {
+            "nom": "courgettes",
+            "quantite": "2"
+          },
+          {
+            "nom": "carottes",
+            "quantite": "2"
+          },
+          {
+            "nom": "sauce soja",
+            "quantite": "4 cuillères à soupe"
+          },
+          {
+            "nom": "miel",
+            "quantite": "2 cuillères à soupe"
+          },
+          {
+            "nom": "ail",
+            "quantite": "2 gousses"
+          },
+          {
+            "nom": "gingembre frais",
+            "quantite": "1 morceau de 2 cm"
+          },
+          {
+            "nom": "huile de sésame",
+            "quantite": "1 cuillère à soupe"
+          },
+          {
+            "nom": "huile végétale",
+            "quantite": "2 cuillères à soupe"
+          },
+          {
+            "nom": "graines de sésame",
+            "quantite": "1 cuillère à soupe"
+          }
+        ],
+        "etapes": [
+          "Préparer la marinade avec la sauce soja, le miel, l'ail et le gingembre râpés ; faire mariner les pavés de saumon 10 minutes.",
+          "Cuire les nouilles soba selon les instructions, égoutter et réserver.",
+          "Faire sauter les courgettes et carottes coupées en julienne dans l'huile végétale à feu vif quelques minutes, puis ajouter les nouilles et l'huile de sésame.",
+          "Poêler les pavés de saumon 3-4 minutes de chaque côté en les badigeonnant de la marinade, parsemer de graines de sésame et servir avec le wok."
+        ]
+      },
+      {
+        "jour": "Mardi",
+        "moment": "midi",
+        "plat": "Tartines de jambon de pays, fromage de chèvre et tomates cerises",
+        "description": "Des tartines croustillantes garnies de chèvre frais, de jambon de pays et de tomates cerises rôties quelques minutes au four.",
+        "temps_minutes": 20,
+        "ingredients": [
+          {
+            "nom": "pain de campagne",
+            "quantite": "8 tranches"
+          },
+          {
+            "nom": "jambon de pays",
+            "quantite": "8 tranches"
+          },
+          {
+            "nom": "fromage de chèvre frais",
+            "quantite": "200 g"
+          },
+          {
+            "nom": "tomates cerises",
+            "quantite": "200 g"
+          },
+          {
+            "nom": "herbes de Provence",
+            "quantite": "1 cuillère à café"
+          },
+          {
+            "nom": "miel",
+            "quantite": "1 cuillère à soupe"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "2 cuillères à soupe"
+          },
+          {
+            "nom": "salade verte",
+            "quantite": "1 sachet"
+          }
+        ],
+        "etapes": [
+          "Préchauffer le four à 200°C ; déposer les tranches de pain sur une plaque.",
+          "Étaler le chèvre frais sur chaque tartine, poser une tranche de jambon de pays et quelques tomates cerises coupées en deux.",
+          "Arroser d'un filet de miel et d'huile d'olive, parsemer d'herbes de Provence et enfourner 8-10 minutes.",
+          "Servir les tartines chaudes avec la salade verte assaisonnée."
+        ]
+      },
+      {
+        "jour": "Mardi",
+        "moment": "soir",
+        "plat": "Rôti de porc aux herbes et moutarde, pommes de terre sarladaises",
+        "description": "Un rôti de porc enrobé de moutarde et d'herbes fraîches, cuit au four accompagné de pommes de terre sarladaises dorées.",
+        "temps_minutes": 40,
+        "ingredients": [
+          {
+            "nom": "rôti de porc dans le filet",
+            "quantite": "1 kg"
+          },
+          {
+            "nom": "moutarde à l'ancienne",
+            "quantite": "3 cuillères à soupe"
+          },
+          {
+            "nom": "thym frais",
+            "quantite": "4 brins"
+          },
+          {
+            "nom": "romarin",
+            "quantite": "2 brins"
+          },
+          {
+            "nom": "pommes de terre",
+            "quantite": "1 kg"
+          },
+          {
+            "nom": "ail",
+            "quantite": "4 gousses"
+          },
+          {
+            "nom": "graisse de canard",
+            "quantite": "2 cuillères à soupe"
+          },
+          {
+            "nom": "persil plat",
+            "quantite": "quelques brins"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "2 cuillères à soupe"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "selon goût"
+          }
+        ],
+        "etapes": [
+          "Préchauffer le four à 200°C ; badigeonner le rôti de moutarde, thym et romarin, assaisonner et enfourner dans un plat huilé.",
+          "Couper les pommes de terre en rondelles fines, les faire revenir avec la graisse de canard et l'ail émincé dans une poêle jusqu'à légère coloration.",
+          "Terminer les pommes de terre au four avec le rôti pendant les 20 dernières minutes de cuisson (cuisson totale du rôti : environ 35-40 minutes).",
+          "Laisser reposer le rôti 5 minutes avant de le trancher, parsemer le tout de persil haché et servir."
+        ]
+      },
+      {
+        "jour": "Mercredi",
+        "moment": "midi",
+        "plat": "Salade composée au thon, pommes de terre et haricots verts",
+        "description": "Une salade généreuse mêlant thon en boîte, haricots verts croquants, pommes de terre tièdes et vinaigrette moutardée.",
+        "temps_minutes": 25,
+        "ingredients": [
+          {
+            "nom": "thon en boîte à l'huile",
+            "quantite": "2 boîtes (320 g égoutté)"
+          },
+          {
+            "nom": "pommes de terre à chair ferme",
+            "quantite": "500 g"
+          },
+          {
+            "nom": "haricots verts frais",
+            "quantite": "400 g"
+          },
+          {
+            "nom": "œufs",
+            "quantite": "4"
+          },
+          {
+            "nom": "tomates",
+            "quantite": "2"
+          },
+          {
+            "nom": "moutarde de Dijon",
+            "quantite": "1 cuillère à soupe"
+          },
+          {
+            "nom": "vinaigre de vin rouge",
+            "quantite": "2 cuillères à soupe"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "4 cuillères à soupe"
+          },
+          {
+            "nom": "câpres",
+            "quantite": "2 cuillères à soupe"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "selon goût"
+          }
+        ],
+        "etapes": [
+          "Faire cuire les pommes de terre en robe des champs à l'eau bouillante salée 20 minutes, les écorcer et couper en dés tièdes.",
+          "Cuire les haricots verts et les œufs durs simultanément dans de l'eau bouillante salée (haricots : 7 min, œufs : 10 min), égoutter.",
+          "Préparer la vinaigrette en fouettant moutarde, vinaigre, huile d'olive, sel et poivre.",
+          "Assembler la salade avec tous les ingrédients, arroser de vinaigrette, parsemer de câpres et servir."
+        ]
+      },
+      {
+        "jour": "Mercredi",
+        "moment": "soir",
+        "plat": "Tajine d'agneau aux pruneaux et carottes, semoule fine",
+        "description": "Un tajine d'agneau mijoté aux épices douces, carottes fondantes et pruneaux sucrés, servi sur un lit de semoule légère.",
+        "temps_minutes": 40,
+        "ingredients": [
+          {
+            "nom": "épaule d'agneau coupée en morceaux",
+            "quantite": "800 g"
+          },
+          {
+            "nom": "carottes",
+            "quantite": "3"
+          },
+          {
+            "nom": "pruneaux dénoyautés",
+            "quantite": "150 g"
+          },
+          {
+            "nom": "oignons",
+            "quantite": "2"
+          },
+          {
+            "nom": "ail",
+            "quantite": "3 gousses"
+          },
+          {
+            "nom": "cumin en poudre",
+            "quantite": "1 cuillère à café"
+          },
+          {
+            "nom": "cannelle en poudre",
+            "quantite": "1/2 cuillère à café"
+          },
+          {
+            "nom": "curcuma",
+            "quantite": "1 cuillère à café"
+          },
+          {
+            "nom": "bouillon de volaille",
+            "quantite": "300 ml"
+          },
+          {
+            "nom": "semoule fine",
+            "quantite": "300 g"
+          },
+          {
+            "nom": "beurre",
+            "quantite": "30 g"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "2 cuillères à soupe"
+          },
+          {
+            "nom": "coriandre fraîche",
+            "quantite": "quelques brins"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "selon goût"
+          }
+        ],
+        "etapes": [
+          "Faire revenir les morceaux d'agneau dans l'huile d'olive avec les oignons émincés et l'ail jusqu'à coloration.",
+          "Ajouter les épices, les carottes en rondelles, le bouillon, couvrir et laisser mijoter 25 minutes à feu moyen.",
+          "Incorporer les pruneaux en fin de cuisson et poursuivre 5 minutes pour les réchauffer et les imbiber de sauce.",
+          "Préparer la semoule avec de l'eau bouillante salée et le beurre, servir le tajine dessus parsemé de coriandre fraîche."
+        ]
+      },
+      {
+        "jour": "Jeudi",
+        "moment": "midi",
+        "plat": "Soupe de lentilles corail au lait de coco et lardons grillés",
+        "description": "Une soupe veloutée de lentilles corail parfumée au curry et au lait de coco, agrémentée de lardons croustillants.",
+        "temps_minutes": 30,
+        "ingredients": [
+          {
+            "nom": "lentilles corail",
+            "quantite": "300 g"
+          },
+          {
+            "nom": "lait de coco",
+            "quantite": "200 ml"
+          },
+          {
+            "nom": "bouillon de légumes",
+            "quantite": "1 litre"
+          },
+          {
+            "nom": "oignons",
+            "quantite": "1"
+          },
+          {
+            "nom": "ail",
+            "quantite": "2 gousses"
+          },
+          {
+            "nom": "curry en poudre",
+            "quantite": "1 cuillère à soupe"
+          },
+          {
+            "nom": "lardons fumés",
+            "quantite": "150 g"
+          },
+          {
+            "nom": "tomates pelées en boîte",
+            "quantite": "1 boîte (400 g)"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "1 cuillère à soupe"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "selon goût"
+          }
+        ],
+        "etapes": [
+          "Faire revenir l'oignon émincé et l'ail dans l'huile d'olive avec le curry 2-3 minutes, ajouter les lentilles rincées.",
+          "Verser le bouillon et les tomates pelées, cuire 20 minutes à feu moyen jusqu'à ce que les lentilles soient fondantes.",
+          "Incorporer le lait de coco, mixer partiellement pour une texture veloutée, rectifier l'assaisonnement.",
+          "Faire griller les lardons à la poêle jusqu'à croustillance et les déposer sur la soupe au moment de servir."
+        ]
+      },
+      {
+        "jour": "Jeudi",
+        "moment": "soir",
+        "plat": "Filets de lieu jaune en papillote aux herbes et citron, tian de légumes provençal",
+        "description": "Des filets de lieu jaune cuits en papillote avec herbes fraîches et citron, accompagnés d'un tian de courgettes et tomates gratiné.",
+        "temps_minutes": 35,
+        "ingredients": [
+          {
+            "nom": "filets de lieu jaune",
+            "quantite": "4 (environ 150 g chacun)"
+          },
+          {
+            "nom": "courgettes",
+            "quantite": "2"
+          },
+          {
+            "nom": "tomates",
+            "quantite": "3"
+          },
+          {
+            "nom": "citron",
+            "quantite": "1"
+          },
+          {
+            "nom": "thym frais",
+            "quantite": "4 brins"
+          },
+          {
+            "nom": "persil plat",
+            "quantite": "quelques brins"
+          },
+          {
+            "nom": "ail",
+            "quantite": "2 gousses"
+          },
+          {
+            "nom": "parmesan râpé",
+            "quantite": "50 g"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "4 cuillères à soupe"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "selon goût"
+          }
+        ],
+        "etapes": [
+          "Préchauffer le four à 200°C ; disposer les rondelles de courgettes et tomates alternées dans un plat huilé, parsemer d'ail, thym, parmesan, huile d'olive, enfourner 20 minutes.",
+          "Placer chaque filet de lieu jaune sur un carré de papier cuisson, ajouter rondelles de citron, herbes, sel, poivre et un filet d'huile d'olive.",
+          "Refermer les papillotes hermétiquement et enfourner sur une autre grille les 15 dernières minutes de cuisson du tian.",
+          "Ouvrir les papillotes au moment de servir et accompagner du tian provençal bien doré."
+        ]
+      },
+      {
+        "jour": "Vendredi",
+        "moment": "midi",
+        "plat": "Œufs cocotte jambon et crème, toasts grillés",
+        "description": "Des œufs cuits en cocotte avec une crème légère et des dés de jambon, servis avec des toasts croustillants – repas simple et rapide.",
+        "temps_minutes": 20,
+        "ingredients": [
+          {
+            "nom": "œufs",
+            "quantite": "8"
+          },
+          {
+            "nom": "crème fraîche épaisse",
+            "quantite": "8 cuillères à soupe"
+          },
+          {
+            "nom": "jambon blanc",
+            "quantite": "4 tranches"
+          },
+          {
+            "nom": "gruyère râpé",
+            "quantite": "60 g"
+          },
+          {
+            "nom": "pain de mie ou baguette",
+            "quantite": "8 tranches"
+          },
+          {
+            "nom": "beurre",
+            "quantite": "20 g"
+          },
+          {
+            "nom": "ciboulette fraîche",
+            "quantite": "quelques brins"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "selon goût"
+          }
+        ],
+        "etapes": [
+          "Préchauffer le four à 180°C et beurrer 4 petits ramequins ou cocottes individuelles.",
+          "Couper le jambon en petits dés, répartir dans les ramequins, ajouter 2 cuillères de crème par ramequin, casser 2 œufs dessus, saler, poivrer et parsemer de gruyère.",
+          "Cuire au bain-marie au four 12-15 minutes selon la consistance désirée (blanc pris, jaune coulant).",
+          "Faire griller les tranches de pain, parsemer les œufs cocotte de ciboulette ciselée et servir aussitôt."
+        ]
+      },
+      {
+        "jour": "Vendredi",
+        "moment": "soir",
+        "plat": "Entrecôte grillée au beurre maître d'hôtel, frites maison et salade verte",
+        "description": "Une entrecôte grillée savoureuse nappée d'un beurre persillé maison, servie avec des frites croustillantes et une salade fraîche.",
+        "temps_minutes": 40,
+        "ingredients": [
+          {
+            "nom": "entrecôtes de bœuf",
+            "quantite": "4 (environ 200 g chacune)"
+          },
+          {
+            "nom": "pommes de terre à frites",
+            "quantite": "1 kg"
+          },
+          {
+            "nom": "beurre",
+            "quantite": "80 g"
+          },
+          {
+            "nom": "persil plat",
+            "quantite": "1 bouquet"
+          },
+          {
+            "nom": "ail",
+            "quantite": "1 gousse"
+          },
+          {
+            "nom": "jus de citron",
+            "quantite": "1/2 citron"
+          },
+          {
+            "nom": "salade verte",
+            "quantite": "1 sachet"
+          },
+          {
+            "nom": "huile de friture",
+            "quantite": "1 litre"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "selon goût"
+          },
+          {
+            "nom": "vinaigre balsamique",
+            "quantite": "1 cuillère à soupe"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "2 cuillères à soupe"
+          }
+        ],
+        "etapes": [
+          "Préparer le beurre maître d'hôtel en mélangeant beurre ramolli, persil haché, ail émincé, jus de citron, sel et poivre ; rouler en boudin dans du film alimentaire et réserver au frais.",
+          "Couper les pommes de terre en bâtonnets, les rincer, sécher et faire frire en deux fois (première friture à 150°C, puis à 180°C pour dorer) ; égoutter et saler.",
+          "Saisir les entrecôtes dans une poêle bien chaude ou sur un gril 2-3 minutes par face selon la cuisson désirée, saler et poivrer.",
+          "Déposer une rondelle de beurre maître d'hôtel sur chaque entrecôte chaude, servir avec les frites et la salade assaisonnée."
+        ]
+      },
+      {
+        "jour": "Samedi",
+        "moment": "midi",
+        "plat": "Salade de riz au poulet rôti froid, maïs et concombre",
+        "description": "Une salade de riz froide et colorée avec des restes de poulet rôti ou poulet cuit, maïs, concombre et vinaigrette légère.",
+        "temps_minutes": 20,
+        "ingredients": [
+          {
+            "nom": "riz long grain",
+            "quantite": "300 g"
+          },
+          {
+            "nom": "blancs ou cuisses de poulet cuits",
+            "quantite": "400 g"
+          },
+          {
+            "nom": "maïs en boîte",
+            "quantite": "1 boîte (280 g égoutté)"
+          },
+          {
+            "nom": "concombre",
+            "quantite": "1"
+          },
+          {
+            "nom": "tomates cerises",
+            "quantite": "150 g"
+          },
+          {
+            "nom": "ciboulette",
+            "quantite": "quelques brins"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "3 cuillères à soupe"
+          },
+          {
+            "nom": "vinaigre de cidre",
+            "quantite": "1 cuillère à soupe"
+          },
+          {
+            "nom": "moutarde de Dijon",
+            "quantite": "1 cuillère à café"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "selon goût"
+          }
+        ],
+        "etapes": [
+          "Cuire le riz à l'eau bouillante salée selon les instructions, rincer à l'eau froide et égoutter.",
+          "Effilocher le poulet cuit en petits morceaux, couper le concombre en dés et les tomates cerises en deux.",
+          "Préparer la vinaigrette avec huile d'olive, vinaigre de cidre, moutarde, sel et poivre.",
+          "Mélanger le riz avec le poulet, maïs, concombre, tomates, arroser de vinaigrette, parsemer de ciboulette et servir frais."
+        ]
+      },
+      {
+        "jour": "Samedi",
+        "moment": "soir",
+        "plat": "Coquilles Saint-Jacques poêlées au beurre de corail, risotto au parmesan",
+        "description": "Des noix de Saint-Jacques dorées à la poêle sur un risotto crémeux au parmesan, un repas de week-end élégant et savoureux.",
+        "temps_minutes": 40,
+        "ingredients": [
+          {
+            "nom": "noix de Saint-Jacques avec corail",
+            "quantite": "16 pièces"
+          },
+          {
+            "nom": "riz à risotto (arborio)",
+            "quantite": "300 g"
+          },
+          {
+            "nom": "bouillon de légumes ou de volaille chaud",
+            "quantite": "1 litre"
+          },
+          {
+            "nom": "oignon",
+            "quantite": "1"
+          },
+          {
+            "nom": "vin blanc sec",
+            "quantite": "100 ml"
+          },
+          {
+            "nom": "parmesan râpé",
+            "quantite": "80 g"
+          },
+          {
+            "nom": "beurre",
+            "quantite": "80 g"
+          },
+          {
+            "nom": "échalotes",
+            "quantite": "2"
+          },
+          {
+            "nom": "persil plat",
+            "quantite": "quelques brins"
+          },
+          {
+            "nom": "citron",
+            "quantite": "1"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "2 cuillères à soupe"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "selon goût"
+          }
+        ],
+        "etapes": [
+          "Faire suer l'oignon et une échalote émincés dans 20 g de beurre, ajouter le riz, nacrer 1 minute, déglacer au vin blanc puis ajouter le bouillon chaud louche par louche en remuant constamment jusqu'à cuisson al dente (18-20 min).",
+          "Incorporer le parmesan et 30 g de beurre hors du feu, couvrir et laisser reposer.",
+          "Récupérer les coraux des Saint-Jacques et les mixer avec 30 g de beurre mou, sel et jus de citron pour faire le beurre de corail ; saisir les noix 1-2 minutes par face dans une poêle très chaude avec l'huile d'olive.",
+          "Dresser le risotto dans les assiettes, poser les Saint-Jacques dessus, déposer une noisette de beurre de corail sur chaque noix et parsemer de persil haché."
+        ]
+      },
+      {
+        "jour": "Dimanche",
+        "moment": "midi",
+        "plat": "Poulet rôti en cocotte façon grand-mère, petits légumes et pommes de terre",
+        "description": "Un poulet entier rôti à la cocotte avec pommes de terre, carottes et oignons, comme chez la grand-mère – simple et réconfortant.",
+        "temps_minutes": 40,
+        "ingredients": [
+          {
+            "nom": "poulet fermier entier",
+            "quantite": "1,5 kg"
+          },
+          {
+            "nom": "pommes de terre",
+            "quantite": "600 g"
+          },
+          {
+            "nom": "carottes",
+            "quantite": "3"
+          },
+          {
+            "nom": "oignons",
+            "quantite": "2"
+          },
+          {
+            "nom": "ail",
+            "quantite": "4 gousses"
+          },
+          {
+            "nom": "thym frais",
+            "quantite": "4 brins"
+          },
+          {
+            "nom": "laurier",
+            "quantite": "2 feuilles"
+          },
+          {
+            "nom": "beurre",
+            "quantite": "40 g"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "2 cuillères à soupe"
+          },
+          {
+            "nom": "bouillon de volaille",
+            "quantite": "200 ml"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "selon goût"
+          }
+        ],
+        "etapes": [
+          "Dorer le poulet entier assaisonné dans une grande cocotte avec beurre et huile d'olive sur toutes ses faces.",
+          "Ajouter les oignons, carottes en rondelles, pommes de terre, ail, thym et laurier autour du poulet, verser le bouillon.",
+          "Couvrir et cuire à feu moyen-doux 40 minutes, en retournant le poulet à mi-cuisson et en arrosant régulièrement.",
+          "Vérifier la cuisson du poulet (jus clair à la cuisse), rectifier l'assaisonnement et servir directement dans la cocotte."
+        ]
+      },
+      {
+        "jour": "Dimanche",
+        "moment": "soir",
+        "plat": "Velouté de tomates rôties au basilic et chorizo grillé, pain grillé",
+        "description": "Un velouté de tomates rôties au four parfumé au basilic frais, accompagné de tranches de chorizo grillé et de pain croustillant.",
+        "temps_minutes": 35,
+        "ingredients": [
+          {
+            "nom": "tomates mûres",
+            "quantite": "1 kg"
+          },
+          {
+            "nom": "chorizo doux",
+            "quantite": "200 g"
+          },
+          {
+            "nom": "oignon rouge",
+            "quantite": "1"
+          },
+          {
+            "nom": "ail",
+            "quantite": "3 gousses"
+          },
+          {
+            "nom": "basilic frais",
+            "quantite": "1 bouquet"
+          },
+          {
+            "nom": "bouillon de légumes",
+            "quantite": "300 ml"
+          },
+          {
+            "nom": "crème fraîche liquide",
+            "quantite": "100 ml"
+          },
+          {
+            "nom": "sucre en poudre",
+            "quantite": "1 cuillère à café"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "3 cuillères à soupe"
+          },
+          {
+            "nom": "pain de campagne",
+            "quantite": "4 tranches"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "selon goût"
+          }
+        ],
+        "etapes": [
+          "Préchauffer le four à 200°C ; couper les tomates en deux, les déposer avec l'oignon en quartiers et l'ail sur une plaque, arroser d'huile d'olive, sucre, sel et poivre et rôtir 20 minutes.",
+          "Mixer les légumes rôtis avec le bouillon chaud et la crème fraîche jusqu'à obtenir un velouté lisse ; rectifier l'assaisonnement et ajouter les feuilles de basilic.",
+          "Couper le chorizo en rondelles et les faire griller à sec dans une poêle 2-3 minutes de chaque côté jusqu'à croustillance.",
+          "Faire griller les tranches de pain, servir le velouté en bols garnis de rondelles de chorizo et accompagner des toasts."
+        ]
+      }
+    ],
+    "liste_courses": [
+      {
+        "rayon": "Viandes & poissons",
+        "items": [
+          {
+            "nom": "filets de poulet",
+            "quantite": "500 g (wraps lundi midi)"
+          },
+          {
+            "nom": "poulet fermier entier",
+            "quantite": "1,5 kg (dimanche midi)"
+          },
+          {
+            "nom": "blancs ou cuisses de poulet cuits (ou à cuire)",
+            "quantite": "400 g (salade riz samedi midi)"
+          },
+          {
+            "nom": "rôti de porc dans le filet",
+            "quantite": "1 kg (mardi soir)"
+          },
+          {
+            "nom": "épaule d'agneau coupée en morceaux",
+            "quantite": "800 g (tajine mercredi soir)"
+          },
+          {
+            "nom": "entrecôtes de bœuf",
+            "quantite": "4 pièces d'environ 200 g chacune (vendredi soir)"
+          },
+          {
+            "nom": "pavés de saumon",
+            "quantite": "4 pièces d'environ 150 g chacune (lundi soir)"
+          },
+          {
+            "nom": "filets de lieu jaune",
+            "quantite": "4 pièces d'environ 150 g chacune (jeudi soir)"
+          },
+          {
+            "nom": "noix de Saint-Jacques avec corail",
+            "quantite": "16 pièces (samedi soir)"
+          },
+          {
+            "nom": "thon en boîte à l'huile",
+            "quantite": "2 boîtes de 160 g égoutté (mercredi midi)"
+          },
+          {
+            "nom": "lardons fumés",
+            "quantite": "150 g (soupe lentilles jeudi midi)"
+          },
+          {
+            "nom": "jambon de pays",
+            "quantite": "8 tranches (tartines mardi midi)"
+          },
+          {
+            "nom": "jambon blanc",
+            "quantite": "4 tranches (œufs cocotte vendredi midi)"
+          },
+          {
+            "nom": "chorizo doux",
+            "quantite": "200 g (velouté dimanche soir)"
+          }
+        ]
+      },
+      {
+        "rayon": "Fruits & légumes",
+        "items": [
+          {
+            "nom": "avocats",
+            "quantite": "2 (wraps lundi midi)"
+          },
+          {
+            "nom": "tomates",
+            "quantite": "10 (dont 3 pour tian jeudi, 2 pour salade mercredi, 2 pour tartines, 3 diverses)"
+          },
+          {
+            "nom": "tomates cerises",
+            "quantite": "350 g (200 g tartines + 150 g salade riz)"
+          },
+          {
+            "nom": "tomates mûres",
+            "quantite": "1 kg (velouté dimanche soir)"
+          },
+          {
+            "nom": "tomates pelées en boîte",
+            "quantite": "1 boîte 400 g (soupe lentilles)"
+          },
+          {
+            "nom": "courgettes",
+            "quantite": "4 (2 wok lundi soir + 2 tian jeudi soir)"
+          },
+          {
+            "nom": "carottes",
+            "quantite": "8 (2 wok lundi soir + 3 tajine mercredi + 3 cocotte dimanche)"
+          },
+          {
+            "nom": "pommes de terre",
+            "quantite": "2,6 kg (1 kg sarladaises mardi + 500 g salade mercredi + 600 g cocotte dimanche + 500 g frites vendredi)"
+          },
+          {
+            "nom": "pommes de terre à frites",
+            "quantite": "1 kg (vendredi soir) — inclus dans les pommes de terre ci-dessus"
+          },
+          {
+            "nom": "haricots verts frais",
+            "quantite": "400 g (salade mercredi midi)"
+          },
+          {
+            "nom": "concombre",
+            "quantite": "1 (salade riz samedi midi)"
+          },
+          {
+            "nom": "oignons",
+            "quantite": "7 (2 tajine + 2 porc mardi + 1 soupe lentilles + 2 cocotte dimanche)"
+          },
+          {
+            "nom": "oignon rouge",
+            "quantite": "1 (velouté dimanche soir)"
+          },
+          {
+            "nom": "échalotes",
+            "quantite": "2 (risotto samedi soir)"
+          },
+          {
+            "nom": "ail",
+            "quantite": "2 têtes (usage multiple toute la semaine)"
+          },
+          {
+            "nom": "laitue",
+            "quantite": "1/2 tête (wraps lundi midi)"
+          },
+          {
+            "nom": "salade verte en sachet",
+            "quantite": "2 sachets (tartines mardi + entrecôte vendredi)"
+          },
+          {
+            "nom": "gingembre frais",
+            "quantite": "1 morceau de 2 cm (wok lundi soir)"
+          },
+          {
+            "nom": "citrons",
+            "quantite": "4 (wraps + papillote + beurre maître d'hôtel + risotto)"
+          },
+          {
+            "nom": "persil plat",
+            "quantite": "2 bouquets (usage multiple)"
+          },
+          {
+            "nom": "coriandre fraîche",
+            "quantite": "1 bouquet (tajine mercredi)"
+          },
+          {
+            "nom": "ciboulette fraîche",
+            "quantite": "2 bouquets (œufs cocotte + salade riz)"
+          },
+          {
+            "nom": "basilic frais",
+            "quantite": "1 bouquet (velouté dimanche)"
+          },
+          {
+            "nom": "thym frais",
+            "quantite": "1 botte (porc mardi + papillote jeudi + cocotte dimanche)"
+          },
+          {
+            "nom": "romarin",
+            "quantite": "quelques brins (porc mardi)"
+          }
+        ]
+      },
+      {
+        "rayon": "Épicerie",
+        "items": [
+          {
+            "nom": "tortillas de blé grandes",
+            "quantite": "4 (wraps lundi midi)"
+          },
+          {
+            "nom": "nouilles soba",
+            "quantite": "300 g (wok lundi soir)"
+          },
+          {
+            "nom": "riz à risotto arborio",
+            "quantite": "300 g (samedi soir)"
+          },
+          {
+            "nom": "riz long grain",
+            "quantite": "300 g (salade riz samedi midi)"
+          },
+          {
+            "nom": "semoule fine",
+            "quantite": "300 g (tajine mercredi soir)"
+          },
+          {
+            "nom": "lentilles corail",
+            "quantite": "300 g (soupe jeudi midi)"
+          },
+          {
+            "nom": "lait de coco",
+            "quantite": "200 ml (wok lundi soir)"
+          },
+          {
+            "nom": "sauce soja",
+            "quantite": "4 cuillères à soupe (wok lundi soir)"
+          },
+          {
+            "nom": "miel",
+            "quantite": "5 cuillères à soupe (saumon lundi + tartines mardi + côtes porc)"
+          },
+          {
+            "nom": "huile de sésame",
+            "quantite": "1 cuillère à soupe (wok lundi soir)"
+          },
+          {
+            "nom": "graines de sésame",
+            "quantite": "1 cuillère à soupe (wok lundi soir)"
+          },
+          {
+            "nom": "bouillon de légumes",
+            "quantite": "1,3 litre (lentilles + velouté dimanche)"
+          },
+          {
+            "nom": "bouillon de volaille",
+            "quantite": "500 ml (tajine mercredi + risotto samedi + cocotte dimanche)"
+          },
+          {
+            "nom": "vin blanc sec",
+            "quantite": "100 ml (risotto samedi)"
+          },
+          {
+            "nom": "moutarde à l'ancienne",
+            "quantite": "3 cuillères à soupe (porc mardi)"
+          },
+          {
+            "nom": "moutarde de Dijon",
+            "quantite": "3 cuillères à soupe (salade mercredi + vinaigrette riz + maître d'hôtel)"
+          },
+          {
+            "nom": "vinaigre de vin rouge",
+            "quantite": "2 cuillères à soupe (salade mercredi)"
+          },
+          {
+            "nom": "vinaigre balsamique",
+            "quantite": "1 cuillère à soupe (vinaigrette vendredi)"
+          },
+          {
+            "nom": "vinaigre de cidre",
+            "quantite": "1 cuillère à soupe (salade riz samedi)"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "1 bouteille (usage multiple toute la semaine)"
+          },
+          {
+            "nom": "huile végétale",
+            "quantite": "2 cuillères à soupe (wok lundi)"
+          },
+          {
+            "nom": "huile de friture",
+            "quantite": "1 litre (frites vendredi)"
+          },
+          {
+            "nom": "câpres",
+            "quantite": "2 cuillères à soupe (salade mercredi)"
+          },
+          {
+            "nom": "pruneaux dénoyautés",
+            "quantite": "150 g (tajine mercredi)"
+          },
+          {
+            "nom": "cumin en poudre",
+            "quantite": "1 cuillère à café (tajine mercredi)"
+          },
+          {
+            "nom": "cannelle en poudre",
+            "quantite": "1/2 cuillère à café (tajine mercredi)"
+          },
+          {
+            "nom": "curcuma",
+            "quantite": "1 cuillère à café (tajine mercredi)"
+          },
+          {
+            "nom": "curry en poudre",
+            "quantite": "1 cuillère à soupe (soupe lentilles jeudi)"
+          },
+          {
+            "nom": "herbes de Provence",
+            "quantite": "1 cuillère à café (tartines mardi)"
+          },
+          {
+            "nom": "sucre en poudre",
+            "quantite": "1 cuillère à café (velouté dimanche)"
+          },
+          {
+            "nom": "maïs en boîte",
+            "quantite": "1 boîte 280 g égoutté (salade riz samedi)"
+          },
+          {
+            "nom": "pain de mie ou baguette",
+            "quantite": "8 tranches (œufs cocotte vendredi)"
+          },
+          {
+            "nom": "pain de campagne",
+            "quantite": "12 tranches (tartines mardi + toasts dimanche)"
+          },
+          {
+            "nom": "graisse de canard",
+            "quantite": "2 cuillères à soupe (sarladaises mardi)"
+          },
+          {
+            "nom": "laurier",
+            "quantite": "2 feuilles (cocotte dimanche)"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "selon usage"
+          }
+        ]
+      },
+      {
+        "rayon": "Produits laitiers & œufs",
+        "items": [
+          {
+            "nom": "yaourt nature",
+            "quantite": "2 (wraps lundi midi)"
+          },
+          {
+            "nom": "fromage de chèvre frais",
+            "quantite": "200 g (tartines mardi midi)"
+          },
+          {
+            "nom": "crème fraîche épaisse",
+            "quantite": "8 cuillères à soupe (œufs cocotte vendredi)"
+          },
+          {
+            "nom": "crème fraîche liquide",
+            "quantite": "100 ml (velouté dimanche)"
+          },
+          {
+            "nom": "parmesan râpé",
+            "quantite": "130 g (50 g tian jeudi + 80 g risotto samedi)"
+          },
+          {
+            "nom": "gruyère râpé",
+            "quantite": "60 g (œufs cocotte vendredi)"
+          },
+          {
+            "nom": "beurre",
+            "quantite": "270 g (usage multiple : wok, sarladaises, maître d'hôtel, risotto, cocotte, œufs cocotte)"
+          },
+          {
+            "nom": "œufs",
+            "quantite": "12 (4 salade mercredi + 8 œufs cocotte vendredi)"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "semaine_du": "2026-10-25",
     "menus": [
       {
@@ -12068,1132 +13217,6 @@
           {
             "nom": "œufs",
             "quantite": "10"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "semaine_du": "2026-08-09",
-    "menus": [
-      {
-        "jour": "Lundi",
-        "moment": "midi",
-        "plat": "Salade de pâtes au poulet grillé et tomates séchées",
-        "description": "Une salade de pâtes fraîche et colorée avec des lamelles de poulet grillé, tomates séchées et roquette.",
-        "temps_minutes": 25,
-        "ingredients": [
-          {
-            "nom": "pâtes fusilli",
-            "quantite": "320 g"
-          },
-          {
-            "nom": "filets de poulet",
-            "quantite": "500 g"
-          },
-          {
-            "nom": "tomates séchées à l'huile",
-            "quantite": "80 g"
-          },
-          {
-            "nom": "roquette",
-            "quantite": "60 g"
-          },
-          {
-            "nom": "parmesan râpé",
-            "quantite": "40 g"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "3 cuillères à soupe"
-          },
-          {
-            "nom": "jus de citron",
-            "quantite": "1 citron"
-          },
-          {
-            "nom": "sel, poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Cuire les pâtes al dente dans de l'eau salée, égoutter et laisser refroidir.",
-          "Griller les filets de poulet assaisonnés à la poêle avec un filet d'huile, puis les trancher en lamelles.",
-          "Mélanger les pâtes avec les tomates séchées coupées, la roquette et le poulet.",
-          "Assaisonner avec huile d'olive, jus de citron, sel, poivre et parsemer de parmesan."
-        ]
-      },
-      {
-        "jour": "Lundi",
-        "moment": "soir",
-        "plat": "Tajine de veau aux citrons confits et olives vertes",
-        "description": "Un mijoté de veau parfumé aux épices douces, citrons confits et olives, servi avec de la semoule.",
-        "temps_minutes": 40,
-        "ingredients": [
-          {
-            "nom": "blanquette de veau (morceaux)",
-            "quantite": "700 g"
-          },
-          {
-            "nom": "citrons confits",
-            "quantite": "2 pièces"
-          },
-          {
-            "nom": "olives vertes dénoyautées",
-            "quantite": "100 g"
-          },
-          {
-            "nom": "oignons",
-            "quantite": "2 pièces"
-          },
-          {
-            "nom": "gousses d'ail",
-            "quantite": "3 gousses"
-          },
-          {
-            "nom": "cumin en poudre",
-            "quantite": "1 cuillère à café"
-          },
-          {
-            "nom": "curcuma",
-            "quantite": "1 cuillère à café"
-          },
-          {
-            "nom": "gingembre en poudre",
-            "quantite": "1 cuillère à café"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "2 cuillères à soupe"
-          },
-          {
-            "nom": "bouillon de volaille",
-            "quantite": "300 ml"
-          },
-          {
-            "nom": "semoule fine",
-            "quantite": "280 g"
-          },
-          {
-            "nom": "coriandre fraîche",
-            "quantite": "1 bouquet"
-          },
-          {
-            "nom": "sel, poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Faire revenir les oignons émincés et l'ail dans l'huile d'olive, ajouter les épices puis dorer les morceaux de veau.",
-          "Ajouter le bouillon, les citrons confits coupés en quartiers et les olives, couvrir et mijoter 30 minutes.",
-          "Préparer la semoule en la couvrant d'eau bouillante salée, laisser gonfler 5 minutes puis égrener avec une fourchette.",
-          "Servir le veau sur la semoule, parsemer de coriandre fraîche ciselée."
-        ]
-      },
-      {
-        "jour": "Mardi",
-        "moment": "midi",
-        "plat": "Velouté de poireaux au saumon fumé",
-        "description": "Un velouté doux et onctueux de poireaux garni de lamelles de saumon fumé et de crème fraîche.",
-        "temps_minutes": 30,
-        "ingredients": [
-          {
-            "nom": "poireaux",
-            "quantite": "4 pièces"
-          },
-          {
-            "nom": "pommes de terre",
-            "quantite": "300 g"
-          },
-          {
-            "nom": "saumon fumé",
-            "quantite": "200 g"
-          },
-          {
-            "nom": "crème fraîche épaisse",
-            "quantite": "4 cuillères à soupe"
-          },
-          {
-            "nom": "bouillon de légumes",
-            "quantite": "1 litre"
-          },
-          {
-            "nom": "beurre",
-            "quantite": "20 g"
-          },
-          {
-            "nom": "ciboulette fraîche",
-            "quantite": "1 bouquet"
-          },
-          {
-            "nom": "sel, poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Émincer les poireaux et les faire fondre dans le beurre à feu doux pendant 5 minutes.",
-          "Ajouter les pommes de terre épluchées et coupées en dés, verser le bouillon et cuire 20 minutes.",
-          "Mixer jusqu'à obtenir un velouté lisse, ajuster l'assaisonnement.",
-          "Servir avec une cuillère de crème, des lamelles de saumon fumé et de la ciboulette ciselée."
-        ]
-      },
-      {
-        "jour": "Mardi",
-        "moment": "soir",
-        "plat": "Cuisses de canard confites, lentilles vertes à la moutarde",
-        "description": "Des cuisses de canard confites dorées à la poêle accompagnées de lentilles vertes mijotées à la moutarde.",
-        "temps_minutes": 35,
-        "ingredients": [
-          {
-            "nom": "cuisses de canard confites (en boîte ou sous vide)",
-            "quantite": "4 pièces"
-          },
-          {
-            "nom": "lentilles vertes du Puy",
-            "quantite": "320 g"
-          },
-          {
-            "nom": "moutarde à l'ancienne",
-            "quantite": "2 cuillères à soupe"
-          },
-          {
-            "nom": "carottes",
-            "quantite": "2 pièces"
-          },
-          {
-            "nom": "oignon",
-            "quantite": "1 pièce"
-          },
-          {
-            "nom": "bouillon de volaille",
-            "quantite": "700 ml"
-          },
-          {
-            "nom": "thym",
-            "quantite": "2 branches"
-          },
-          {
-            "nom": "laurier",
-            "quantite": "2 feuilles"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "1 cuillère à soupe"
-          },
-          {
-            "nom": "sel, poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Cuire les lentilles avec oignon, carottes en dés, thym et laurier dans le bouillon pendant 25 minutes.",
-          "Égoutter légèrement les lentilles et incorporer la moutarde à l'ancienne, rectifier l'assaisonnement.",
-          "Poêler les cuisses de canard confites côté peau à feu vif 5 à 7 minutes pour les rendre croustillantes.",
-          "Servir les cuisses de canard sur le lit de lentilles moutardées."
-        ]
-      },
-      {
-        "jour": "Mercredi",
-        "moment": "midi",
-        "plat": "Quesadillas au jambon, fromage et maïs",
-        "description": "Des tortillas garnies de jambon, fromage fondu et maïs, dorées à la poêle pour un repas rapide et gourmand.",
-        "temps_minutes": 20,
-        "ingredients": [
-          {
-            "nom": "tortillas de blé (grandes)",
-            "quantite": "8 pièces"
-          },
-          {
-            "nom": "jambon blanc",
-            "quantite": "200 g"
-          },
-          {
-            "nom": "fromage râpé (emmental ou cheddar)",
-            "quantite": "160 g"
-          },
-          {
-            "nom": "maïs en boîte égoutté",
-            "quantite": "200 g"
-          },
-          {
-            "nom": "tomates",
-            "quantite": "2 pièces"
-          },
-          {
-            "nom": "crème fraîche",
-            "quantite": "4 cuillères à soupe"
-          },
-          {
-            "nom": "huile neutre",
-            "quantite": "1 cuillère à soupe"
-          },
-          {
-            "nom": "sel, poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Couper le jambon en petits morceaux et trancher les tomates en rondelles fines.",
-          "Garnir une tortilla de fromage râpé, jambon, maïs et tomates, poivrer, refermer avec une seconde tortilla.",
-          "Faire dorer chaque quesadilla dans une poêle légèrement huilée 2 à 3 minutes de chaque côté.",
-          "Couper en quartiers et servir avec une cuillère de crème fraîche."
-        ]
-      },
-      {
-        "jour": "Mercredi",
-        "moment": "soir",
-        "plat": "Filets de truite aux amandes remplacées par graines de sésame, épinards sautés et riz",
-        "description": "Des filets de truite dorés au beurre et graines de sésame, accompagnés d'épinards frais sautés à l'ail et de riz basmati.",
-        "temps_minutes": 30,
-        "ingredients": [
-          {
-            "nom": "filets de truite",
-            "quantite": "4 pièces (environ 160 g chacun)"
-          },
-          {
-            "nom": "graines de sésame",
-            "quantite": "40 g"
-          },
-          {
-            "nom": "épinards frais",
-            "quantite": "400 g"
-          },
-          {
-            "nom": "riz basmati",
-            "quantite": "280 g"
-          },
-          {
-            "nom": "beurre",
-            "quantite": "30 g"
-          },
-          {
-            "nom": "gousses d'ail",
-            "quantite": "2 gousses"
-          },
-          {
-            "nom": "jus de citron",
-            "quantite": "1 citron"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "2 cuillères à soupe"
-          },
-          {
-            "nom": "sel, poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Cuire le riz basmati selon les instructions, réserver au chaud.",
-          "Presser les graines de sésame sur la face supérieure des filets de truite assaisonnés.",
-          "Faire dorer les filets côté sésame dans le beurre moussant 3 minutes, retourner et cuire encore 2 minutes.",
-          "Sauter les épinards avec l'ail émincé dans l'huile d'olive 2 minutes, saler, poivrer et servir avec le riz et la truite arrosée de citron."
-        ]
-      },
-      {
-        "jour": "Jeudi",
-        "moment": "midi",
-        "plat": "Salade de betterave rôtie au magret de canard fumé et vinaigrette balsamique",
-        "description": "Une salade généreuse de betteraves rôties chaudes, lamelles de magret de canard fumé et mesclun, relevée d'une vinaigrette balsamique.",
-        "temps_minutes": 30,
-        "ingredients": [
-          {
-            "nom": "betteraves crues",
-            "quantite": "600 g"
-          },
-          {
-            "nom": "magret de canard fumé (tranché)",
-            "quantite": "200 g"
-          },
-          {
-            "nom": "mesclun",
-            "quantite": "100 g"
-          },
-          {
-            "nom": "vinaigre balsamique",
-            "quantite": "2 cuillères à soupe"
-          },
-          {
-            "nom": "moutarde de Dijon",
-            "quantite": "1 cuillère à café"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "4 cuillères à soupe"
-          },
-          {
-            "nom": "miel",
-            "quantite": "1 cuillère à café"
-          },
-          {
-            "nom": "sel, poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Éplucher et couper les betteraves en cubes, les rôtir au four à 200°C avec huile d'olive, sel et poivre pendant 25 minutes.",
-          "Préparer la vinaigrette en mélangeant moutarde, vinaigre balsamique, miel et huile d'olive.",
-          "Disposer le mesclun dans les assiettes, ajouter les betteraves chaudes et les tranches de magret fumé.",
-          "Arroser de vinaigrette et servir immédiatement."
-        ]
-      },
-      {
-        "jour": "Jeudi",
-        "moment": "soir",
-        "plat": "Escalopes de veau à la crème et aux champignons, tagliatelles fraîches",
-        "description": "De tendres escalopes de veau nappées d'une sauce crémeuse aux champignons de Paris, servies avec des tagliatelles fraîches.",
-        "temps_minutes": 30,
-        "ingredients": [
-          {
-            "nom": "escalopes de veau",
-            "quantite": "4 pièces (environ 150 g chacune)"
-          },
-          {
-            "nom": "champignons de Paris",
-            "quantite": "400 g"
-          },
-          {
-            "nom": "crème fraîche liquide entière",
-            "quantite": "200 ml"
-          },
-          {
-            "nom": "échalotes",
-            "quantite": "2 pièces"
-          },
-          {
-            "nom": "beurre",
-            "quantite": "30 g"
-          },
-          {
-            "nom": "vin blanc sec",
-            "quantite": "100 ml"
-          },
-          {
-            "nom": "tagliatelles fraîches",
-            "quantite": "400 g"
-          },
-          {
-            "nom": "persil plat frais",
-            "quantite": "1 bouquet"
-          },
-          {
-            "nom": "sel, poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Faire revenir les échalotes émincées dans le beurre, ajouter les champignons tranchés et cuire jusqu'à évaporation.",
-          "Saisir les escalopes de veau 2 minutes de chaque côté dans la même poêle, réserver.",
-          "Déglacer avec le vin blanc, ajouter la crème, laisser réduire 5 minutes et remettre les escalopes dans la sauce.",
-          "Cuire les tagliatelles al dente, égoutter et servir avec les escalopes nappées de sauce, parsemer de persil ciselé."
-        ]
-      },
-      {
-        "jour": "Vendredi",
-        "moment": "midi",
-        "plat": "Soupe de pois chiches aux lardons et épices douces",
-        "description": "Une soupe généreuse et réconfortante à base de pois chiches, lardons fumés et épices orientales douces.",
-        "temps_minutes": 25,
-        "ingredients": [
-          {
-            "nom": "pois chiches en boîte",
-            "quantite": "2 boîtes (800 g égouttés)"
-          },
-          {
-            "nom": "lardons fumés",
-            "quantite": "150 g"
-          },
-          {
-            "nom": "oignon",
-            "quantite": "1 pièce"
-          },
-          {
-            "nom": "gousses d'ail",
-            "quantite": "3 gousses"
-          },
-          {
-            "nom": "cumin",
-            "quantite": "1 cuillère à café"
-          },
-          {
-            "nom": "paprika doux",
-            "quantite": "1 cuillère à café"
-          },
-          {
-            "nom": "bouillon de légumes",
-            "quantite": "1 litre"
-          },
-          {
-            "nom": "tomates pelées en boîte",
-            "quantite": "400 g"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "2 cuillères à soupe"
-          },
-          {
-            "nom": "coriandre fraîche",
-            "quantite": "quelques brins"
-          },
-          {
-            "nom": "sel, poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Faire revenir les lardons avec l'oignon émincé et l'ail dans l'huile d'olive, ajouter les épices et mélanger.",
-          "Ajouter les pois chiches égouttés, les tomates pelées et le bouillon, porter à ébullition puis mijoter 15 minutes.",
-          "Écraser grossièrement une partie des pois chiches à la fourchette pour épaissir la soupe.",
-          "Servir chaud parsemé de coriandre fraîche et d'un filet d'huile d'olive."
-        ]
-      },
-      {
-        "jour": "Vendredi",
-        "moment": "soir",
-        "plat": "Daurade royale en croûte de sel et légumes méditerranéens rôtis",
-        "description": "Une daurade entière cuite en croûte de sel pour une chair ultra-moelleuse, accompagnée de légumes méditerranéens rôtis au four.",
-        "temps_minutes": 40,
-        "ingredients": [
-          {
-            "nom": "daurades royales entières (vidées)",
-            "quantite": "2 pièces (environ 600 g chacune)"
-          },
-          {
-            "nom": "gros sel de mer",
-            "quantite": "2 kg"
-          },
-          {
-            "nom": "blancs d'œufs",
-            "quantite": "3 pièces"
-          },
-          {
-            "nom": "thym frais",
-            "quantite": "3 branches"
-          },
-          {
-            "nom": "laurier",
-            "quantite": "2 feuilles"
-          },
-          {
-            "nom": "courgettes",
-            "quantite": "2 pièces"
-          },
-          {
-            "nom": "aubergines",
-            "quantite": "2 pièces"
-          },
-          {
-            "nom": "tomates",
-            "quantite": "4 pièces"
-          },
-          {
-            "nom": "oignon rouge",
-            "quantite": "1 pièce"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "4 cuillères à soupe"
-          },
-          {
-            "nom": "herbes de Provence",
-            "quantite": "1 cuillère à soupe"
-          },
-          {
-            "nom": "sel, poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Mélanger le gros sel et les blancs d'œufs pour obtenir une pâte, déposer une couche sur la plaque, poser la daurade avec thym et laurier, recouvrir et enfourner à 220°C pendant 25 minutes.",
-          "Couper courgettes, aubergines, tomates et oignon en morceaux, assaisonner avec huile, herbes de Provence, sel et poivre et rôtir à 200°C en parallèle 25 minutes.",
-          "Sortir la daurade du four, casser la croûte de sel à table et lever les filets.",
-          "Servir les filets avec les légumes rôtis et un filet d'huile d'olive."
-        ]
-      },
-      {
-        "jour": "Samedi",
-        "moment": "midi",
-        "plat": "Galettes de sarrasin au saumon, épinards et œuf",
-        "description": "Des galettes bretonnes garnies de saumon frais poêlé, épinards à la crème et œuf miroir, pour un déjeuner du week-end convivial.",
-        "temps_minutes": 35,
-        "ingredients": [
-          {
-            "nom": "farine de sarrasin",
-            "quantite": "250 g"
-          },
-          {
-            "nom": "œufs",
-            "quantite": "5 pièces"
-          },
-          {
-            "nom": "lait",
-            "quantite": "500 ml"
-          },
-          {
-            "nom": "eau",
-            "quantite": "200 ml"
-          },
-          {
-            "nom": "pavé de saumon (sans peau)",
-            "quantite": "400 g"
-          },
-          {
-            "nom": "épinards surgelés",
-            "quantite": "300 g"
-          },
-          {
-            "nom": "crème fraîche épaisse",
-            "quantite": "4 cuillères à soupe"
-          },
-          {
-            "nom": "beurre",
-            "quantite": "30 g"
-          },
-          {
-            "nom": "sel, poivre",
-            "quantite": "selon goût"
-          },
-          {
-            "nom": "noix de muscade",
-            "quantite": "une pincée"
-          }
-        ],
-        "etapes": [
-          "Préparer la pâte à galette en mélangeant farine de sarrasin, 1 œuf, lait, eau et sel, laisser reposer 10 minutes.",
-          "Cuire les épinards décongelés dans une poêle avec la crème, assaisonner de sel, poivre et muscade.",
-          "Cuire les galettes dans une poêle beurrée, garnir chacune d'épinards, de dés de saumon poêlé et casser un œuf au centre, replier les bords.",
-          "Couvrir quelques secondes pour que l'œuf soit cuit, servir chaud."
-        ]
-      },
-      {
-        "jour": "Samedi",
-        "moment": "soir",
-        "plat": "Côte de bœuf grillée au beurre d'herbes, gratin de macaronis au fromage",
-        "description": "Une côte de bœuf épaisse grillée et nappée de beurre persillé maison, accompagnée d'un gratin de macaronis fondant.",
-        "temps_minutes": 40,
-        "ingredients": [
-          {
-            "nom": "côte de bœuf (environ 1,2 kg)",
-            "quantite": "1 pièce"
-          },
-          {
-            "nom": "beurre doux",
-            "quantite": "80 g"
-          },
-          {
-            "nom": "persil plat",
-            "quantite": "1 bouquet"
-          },
-          {
-            "nom": "ciboulette",
-            "quantite": "1 bouquet"
-          },
-          {
-            "nom": "gousses d'ail",
-            "quantite": "2 gousses"
-          },
-          {
-            "nom": "macaronis",
-            "quantite": "320 g"
-          },
-          {
-            "nom": "lait entier",
-            "quantite": "500 ml"
-          },
-          {
-            "nom": "gruyère râpé",
-            "quantite": "150 g"
-          },
-          {
-            "nom": "farine",
-            "quantite": "30 g"
-          },
-          {
-            "nom": "beurre (pour béchamel)",
-            "quantite": "30 g"
-          },
-          {
-            "nom": "noix de muscade",
-            "quantite": "une pincée"
-          },
-          {
-            "nom": "sel, poivre",
-            "quantite": "selon goût"
-          },
-          {
-            "nom": "huile",
-            "quantite": "1 cuillère à soupe"
-          }
-        ],
-        "etapes": [
-          "Préparer le beurre d'herbes en mélangeant beurre mou, persil et ciboulette ciselés, ail haché, sel et poivre ; former un boudin dans du film alimentaire et réfrigérer.",
-          "Cuire les macaronis al dente, préparer une béchamel légère, mélanger le tout, verser dans un plat, couvrir de gruyère et gratiner 15 minutes au four à 200°C.",
-          "Saisir la côte de bœuf à feu très vif dans une poêle légèrement huilée, 4 à 5 minutes de chaque côté, laisser reposer 5 minutes couverte de papier aluminium.",
-          "Trancher la côte de bœuf, poser une rondelle de beurre d'herbes sur chaque portion et servir avec le gratin."
-        ]
-      },
-      {
-        "jour": "Dimanche",
-        "moment": "midi",
-        "plat": "Quiche lorraine au jambon et fromage",
-        "description": "Une quiche maison dorée et crémeuse garnie de lardons fumés, jambon et gruyère, parfaite pour un déjeuner dominical.",
-        "temps_minutes": 40,
-        "ingredients": [
-          {
-            "nom": "pâte brisée prête à l'emploi",
-            "quantite": "1 rouleau"
-          },
-          {
-            "nom": "lardons fumés",
-            "quantite": "150 g"
-          },
-          {
-            "nom": "jambon blanc",
-            "quantite": "150 g"
-          },
-          {
-            "nom": "œufs",
-            "quantite": "4 pièces"
-          },
-          {
-            "nom": "crème fraîche liquide",
-            "quantite": "200 ml"
-          },
-          {
-            "nom": "lait entier",
-            "quantite": "100 ml"
-          },
-          {
-            "nom": "gruyère râpé",
-            "quantite": "100 g"
-          },
-          {
-            "nom": "noix de muscade",
-            "quantite": "une pincée"
-          },
-          {
-            "nom": "sel, poivre",
-            "quantite": "selon goût"
-          },
-          {
-            "nom": "beurre (pour le moule)",
-            "quantite": "10 g"
-          }
-        ],
-        "etapes": [
-          "Foncer le moule beurré avec la pâte brisée et piquer le fond, précuire 10 minutes à 180°C.",
-          "Faire revenir les lardons à sec, couper le jambon en dés et répartir sur le fond de tarte avec le gruyère.",
-          "Battre les œufs avec la crème, le lait, la muscade, sel et poivre, verser l'appareil sur la garniture.",
-          "Cuire au four à 180°C pendant 30 minutes jusqu'à ce que la quiche soit dorée et prise, laisser tiédir avant de servir avec une salade verte."
-        ]
-      },
-      {
-        "jour": "Dimanche",
-        "moment": "soir",
-        "plat": "Souris d'agneau confites au four, purée de patate douce au cumin",
-        "description": "Des souris d'agneau longuement confites au four avec ail et herbes, servies sur une purée soyeuse de patate douce au cumin.",
-        "temps_minutes": 40,
-        "ingredients": [
-          {
-            "nom": "souris d'agneau",
-            "quantite": "4 pièces"
-          },
-          {
-            "nom": "gousses d'ail",
-            "quantite": "6 gousses"
-          },
-          {
-            "nom": "thym frais",
-            "quantite": "4 branches"
-          },
-          {
-            "nom": "romarin",
-            "quantite": "2 branches"
-          },
-          {
-            "nom": "vin blanc sec",
-            "quantite": "200 ml"
-          },
-          {
-            "nom": "bouillon d'agneau ou de volaille",
-            "quantite": "300 ml"
-          },
-          {
-            "nom": "patates douces",
-            "quantite": "900 g"
-          },
-          {
-            "nom": "beurre",
-            "quantite": "40 g"
-          },
-          {
-            "nom": "cumin en poudre",
-            "quantite": "1 cuillère à café"
-          },
-          {
-            "nom": "crème fraîche",
-            "quantite": "3 cuillères à soupe"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "2 cuillères à soupe"
-          },
-          {
-            "nom": "sel, poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Dorer les souris d'agneau sur toutes les faces dans une cocotte avec l'huile d'olive, saler et poivrer.",
-          "Ajouter l'ail en chemise, thym, romarin, vin blanc et bouillon, couvrir et enfourner à 170°C pendant 2h30 (préparé à l'avance si possible, le soir se limite au dressage).",
-          "Éplucher et cuire les patates douces à l'eau 20 minutes, écraser avec beurre, crème et cumin jusqu'à obtenir une purée lisse.",
-          "Servir les souris d'agneau avec leur jus de cuisson réduit sur la purée de patate douce."
-        ]
-      }
-    ],
-    "liste_courses": [
-      {
-        "rayon": "Viandes & poissons",
-        "items": [
-          {
-            "nom": "filets de poulet",
-            "quantite": "500 g"
-          },
-          {
-            "nom": "blanquette de veau (morceaux)",
-            "quantite": "700 g"
-          },
-          {
-            "nom": "escalopes de veau",
-            "quantite": "4 pièces (~600 g)"
-          },
-          {
-            "nom": "cuisses de canard confites (sous vide ou en boîte)",
-            "quantite": "4 pièces"
-          },
-          {
-            "nom": "magret de canard fumé tranché",
-            "quantite": "200 g"
-          },
-          {
-            "nom": "côte de bœuf",
-            "quantite": "1 pièce (~1,2 kg)"
-          },
-          {
-            "nom": "souris d'agneau",
-            "quantite": "4 pièces"
-          },
-          {
-            "nom": "filets de truite",
-            "quantite": "4 pièces (~160 g chacun)"
-          },
-          {
-            "nom": "daurades royales entières vidées",
-            "quantite": "2 pièces (~600 g chacune)"
-          },
-          {
-            "nom": "pavé de saumon sans peau",
-            "quantite": "400 g"
-          },
-          {
-            "nom": "saumon fumé",
-            "quantite": "200 g"
-          },
-          {
-            "nom": "jambon blanc",
-            "quantite": "350 g"
-          },
-          {
-            "nom": "lardons fumés",
-            "quantite": "300 g"
-          }
-        ]
-      },
-      {
-        "rayon": "Fruits & légumes",
-        "items": [
-          {
-            "nom": "poireaux",
-            "quantite": "4 pièces"
-          },
-          {
-            "nom": "pommes de terre",
-            "quantite": "300 g"
-          },
-          {
-            "nom": "carottes",
-            "quantite": "2 pièces"
-          },
-          {
-            "nom": "courgettes",
-            "quantite": "2 pièces"
-          },
-          {
-            "nom": "aubergines",
-            "quantite": "2 pièces"
-          },
-          {
-            "nom": "tomates",
-            "quantite": "10 pièces"
-          },
-          {
-            "nom": "oignons",
-            "quantite": "4 pièces"
-          },
-          {
-            "nom": "oignon rouge",
-            "quantite": "1 pièce"
-          },
-          {
-            "nom": "échalotes",
-            "quantite": "2 pièces"
-          },
-          {
-            "nom": "ail (têtes)",
-            "quantite": "3 têtes"
-          },
-          {
-            "nom": "betteraves crues",
-            "quantite": "600 g"
-          },
-          {
-            "nom": "champignons de Paris",
-            "quantite": "400 g"
-          },
-          {
-            "nom": "épinards frais",
-            "quantite": "400 g"
-          },
-          {
-            "nom": "roquette",
-            "quantite": "60 g"
-          },
-          {
-            "nom": "mesclun",
-            "quantite": "100 g"
-          },
-          {
-            "nom": "citrons",
-            "quantite": "3 pièces"
-          },
-          {
-            "nom": "citrons confits",
-            "quantite": "2 pièces"
-          },
-          {
-            "nom": "patates douces",
-            "quantite": "900 g"
-          },
-          {
-            "nom": "persil plat frais",
-            "quantite": "3 bouquets"
-          },
-          {
-            "nom": "coriandre fraîche",
-            "quantite": "2 bouquets"
-          },
-          {
-            "nom": "ciboulette fraîche",
-            "quantite": "2 bouquets"
-          },
-          {
-            "nom": "thym frais",
-            "quantite": "1 botte"
-          },
-          {
-            "nom": "romarin frais",
-            "quantite": "2 branches"
-          }
-        ]
-      },
-      {
-        "rayon": "Épicerie",
-        "items": [
-          {
-            "nom": "pâtes fusilli",
-            "quantite": "320 g"
-          },
-          {
-            "nom": "tagliatelles fraîches",
-            "quantite": "400 g"
-          },
-          {
-            "nom": "macaronis",
-            "quantite": "320 g"
-          },
-          {
-            "nom": "riz basmati",
-            "quantite": "560 g"
-          },
-          {
-            "nom": "semoule fine",
-            "quantite": "280 g"
-          },
-          {
-            "nom": "lentilles vertes du Puy",
-            "quantite": "320 g"
-          },
-          {
-            "nom": "pois chiches en boîte",
-            "quantite": "2 boîtes (800 g égouttés)"
-          },
-          {
-            "nom": "tomates pelées en boîte",
-            "quantite": "1 boîte (400 g)"
-          },
-          {
-            "nom": "maïs en boîte",
-            "quantite": "200 g"
-          },
-          {
-            "nom": "tomates séchées à l'huile",
-            "quantite": "80 g"
-          },
-          {
-            "nom": "olives vertes dénoyautées",
-            "quantite": "100 g"
-          },
-          {
-            "nom": "gros sel de mer",
-            "quantite": "2 kg"
-          },
-          {
-            "nom": "farine de sarrasin",
-            "quantite": "250 g"
-          },
-          {
-            "nom": "farine de blé",
-            "quantite": "30 g"
-          },
-          {
-            "nom": "tortillas de blé (grandes)",
-            "quantite": "8 pièces"
-          },
-          {
-            "nom": "pâte brisée prête à l'emploi",
-            "quantite": "1 rouleau"
-          },
-          {
-            "nom": "bouillon de légumes (cubes ou brique)",
-            "quantite": "2 litres"
-          },
-          {
-            "nom": "bouillon de volaille (cubes ou brique)",
-            "quantite": "1 litre"
-          },
-          {
-            "nom": "bouillon d'agneau ou de volaille (pour souris)",
-            "quantite": "300 ml"
-          },
-          {
-            "nom": "vin blanc sec",
-            "quantite": "300 ml"
-          },
-          {
-            "nom": "vinaigre balsamique",
-            "quantite": "1 bouteille"
-          },
-          {
-            "nom": "moutarde de Dijon",
-            "quantite": "1 pot"
-          },
-          {
-            "nom": "moutarde à l'ancienne",
-            "quantite": "1 pot"
-          },
-          {
-            "nom": "miel",
-            "quantite": "1 pot"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "1 bouteille"
-          },
-          {
-            "nom": "huile neutre",
-            "quantite": "petite quantité"
-          },
-          {
-            "nom": "cumin en poudre",
-            "quantite": "1 petite boîte"
-          },
-          {
-            "nom": "curcuma",
-            "quantite": "1 petite boîte"
-          },
-          {
-            "nom": "gingembre en poudre",
-            "quantite": "1 petite boîte"
-          },
-          {
-            "nom": "paprika doux",
-            "quantite": "1 petite boîte"
-          },
-          {
-            "nom": "herbes de Provence",
-            "quantite": "1 petite boîte"
-          },
-          {
-            "nom": "noix de muscade",
-            "quantite": "1 pièce ou petite boîte"
-          },
-          {
-            "nom": "laurier",
-            "quantite": "1 paquet"
-          },
-          {
-            "nom": "graines de sésame",
-            "quantite": "40 g"
-          },
-          {
-            "nom": "parmesan râpé",
-            "quantite": "40 g"
-          }
-        ]
-      },
-      {
-        "rayon": "Produits laitiers & œufs",
-        "items": [
-          {
-            "nom": "œufs",
-            "quantite": "16 pièces"
-          },
-          {
-            "nom": "beurre doux",
-            "quantite": "250 g"
-          },
-          {
-            "nom": "crème fraîche épaisse",
-            "quantite": "300 g"
-          },
-          {
-            "nom": "crème fraîche liquide entière",
-            "quantite": "500 ml"
-          },
-          {
-            "nom": "lait entier",
-            "quantite": "1,1 litre"
-          },
-          {
-            "nom": "gruyère râpé",
-            "quantite": "250 g"
-          },
-          {
-            "nom": "fromage râpé (emmental ou cheddar)",
-            "quantite": "160 g"
-          },
-          {
-            "nom": "fromage râpé (pour béchamel macaronis)",
-            "quantite": "déjà compté dans gruyère"
-          }
-        ]
-      },
-      {
-        "rayon": "Surgelés",
-        "items": [
-          {
-            "nom": "épinards surgelés",
-            "quantite": "300 g"
           }
         ]
       }
