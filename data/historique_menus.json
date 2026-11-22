@@ -1,5 +1,1126 @@
 [
   {
+    "semaine_du": "2026-11-22",
+    "menus": [
+      {
+        "jour": "Lundi",
+        "moment": "midi",
+        "plat": "Salade niçoise au thon frais poêlé",
+        "description": "Une salade fraîche et généreuse avec du thon poêlé, des haricots verts, des œufs durs, des olives et des tomates.",
+        "temps_minutes": 25,
+        "ingredients": [
+          {
+            "nom": "thon frais (pavés)",
+            "quantite": "600 g"
+          },
+          {
+            "nom": "haricots verts",
+            "quantite": "300 g"
+          },
+          {
+            "nom": "œufs",
+            "quantite": "4"
+          },
+          {
+            "nom": "tomates cerises",
+            "quantite": "250 g"
+          },
+          {
+            "nom": "olives noires",
+            "quantite": "80 g"
+          },
+          {
+            "nom": "salade verte (type romaine)",
+            "quantite": "1 pièce"
+          },
+          {
+            "nom": "anchois à l'huile",
+            "quantite": "8 filets"
+          },
+          {
+            "nom": "moutarde de Dijon",
+            "quantite": "1 c. à soupe"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "4 c. à soupe"
+          },
+          {
+            "nom": "vinaigre de vin rouge",
+            "quantite": "2 c. à soupe"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "q.s."
+          }
+        ],
+        "etapes": [
+          "Faire cuire les œufs durs 10 minutes, refroidir et écaler. Blanchir les haricots verts 5 minutes à l'eau bouillante salée, puis les rafraîchir.",
+          "Poêler les pavés de thon 2-3 minutes de chaque côté à feu vif avec un filet d'huile d'olive, saler et poivrer.",
+          "Préparer la vinaigrette en émulsionnant moutarde, vinaigre et huile d'olive.",
+          "Dresser la salade avec les feuilles de romaine, les tomates coupées, les haricots verts, les olives, les anchois, les œufs coupés en quartiers et le thon émietté. Arroser de vinaigrette."
+        ]
+      },
+      {
+        "jour": "Lundi",
+        "moment": "soir",
+        "plat": "Magret de canard poêlé aux cerises de saison, purée de patates douces",
+        "description": "Un magret de canard doré et rosé nappé d'une sauce fruitée acidulée, accompagné d'une purée onctueuse de patates douces.",
+        "temps_minutes": 35,
+        "ingredients": [
+          {
+            "nom": "magrets de canard",
+            "quantite": "2 pièces (env. 350 g chacun)"
+          },
+          {
+            "nom": "patates douces",
+            "quantite": "800 g"
+          },
+          {
+            "nom": "beurre",
+            "quantite": "40 g"
+          },
+          {
+            "nom": "crème fraîche épaisse",
+            "quantite": "4 c. à soupe"
+          },
+          {
+            "nom": "confiture de groseilles ou gelée de fruits rouges",
+            "quantite": "2 c. à soupe"
+          },
+          {
+            "nom": "vinaigre balsamique",
+            "quantite": "2 c. à soupe"
+          },
+          {
+            "nom": "fond de veau (ou bouillon de volaille)",
+            "quantite": "100 ml"
+          },
+          {
+            "nom": "échalotes",
+            "quantite": "2 pièces"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "q.s."
+          }
+        ],
+        "etapes": [
+          "Éplucher et couper les patates douces en cubes, les cuire à l'eau bouillante salée 15 minutes, puis les écraser avec le beurre et la crème pour obtenir une purée lisse.",
+          "Quadriller la peau des magrets au couteau, saler et poivrer. Les poêler côté peau à feu moyen 8 minutes pour faire fondre le gras, puis côté chair 4-5 minutes. Laisser reposer 5 minutes sous papier aluminium.",
+          "Dans la même poêle, faire revenir les échalotes ciselées, déglacer avec le vinaigre balsamique, ajouter le fond de veau et la confiture, laisser réduire 3-4 minutes.",
+          "Trancher les magrets en biais, dresser sur assiette avec la purée et napper de sauce."
+        ]
+      },
+      {
+        "jour": "Mardi",
+        "moment": "midi",
+        "plat": "Soupe de tomates fraîches à la saucisse italienne grillée et pain grillé",
+        "description": "Une soupe de tomates maison parfumée au basilic, accompagnée de tranches de saucisse italienne grillée et de pain croustillant.",
+        "temps_minutes": 30,
+        "ingredients": [
+          {
+            "nom": "tomates mûres",
+            "quantite": "1 kg"
+          },
+          {
+            "nom": "saucisses italiennes douces",
+            "quantite": "400 g"
+          },
+          {
+            "nom": "oignon",
+            "quantite": "1 pièce"
+          },
+          {
+            "nom": "ail",
+            "quantite": "2 gousses"
+          },
+          {
+            "nom": "basilic frais",
+            "quantite": "1 bouquet"
+          },
+          {
+            "nom": "concentré de tomates",
+            "quantite": "1 c. à soupe"
+          },
+          {
+            "nom": "bouillon de légumes",
+            "quantite": "400 ml"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "3 c. à soupe"
+          },
+          {
+            "nom": "pain de campagne",
+            "quantite": "4 tranches"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "q.s."
+          }
+        ],
+        "etapes": [
+          "Faire revenir l'oignon et l'ail émincés dans l'huile d'olive, ajouter les tomates coupées en quartiers, le concentré et le bouillon. Laisser mijoter 15 minutes.",
+          "Mixer la soupe, rectifier l'assaisonnement et ajouter les feuilles de basilic ciselées.",
+          "Griller les saucisses à la poêle ou au gril 8-10 minutes en les retournant, puis les couper en rondelles.",
+          "Toaster les tranches de pain, servir la soupe avec les rondelles de saucisse et les croûtons de pain."
+        ]
+      },
+      {
+        "jour": "Mardi",
+        "moment": "soir",
+        "plat": "Filets de truite saumonée en croûte d'herbes, pommes de terre rôties à l'ail",
+        "description": "Des filets de truite enrobés d'une croûte parfumée de persil et citron, servis avec des pommes de terre rôties à l'ail dorées au four.",
+        "temps_minutes": 40,
+        "ingredients": [
+          {
+            "nom": "filets de truite saumonée",
+            "quantite": "4 pièces (env. 150 g chacun)"
+          },
+          {
+            "nom": "pommes de terre à chair ferme",
+            "quantite": "800 g"
+          },
+          {
+            "nom": "persil plat",
+            "quantite": "1 bouquet"
+          },
+          {
+            "nom": "ciboulette",
+            "quantite": "1/2 bouquet"
+          },
+          {
+            "nom": "chapelure",
+            "quantite": "60 g"
+          },
+          {
+            "nom": "beurre mou",
+            "quantite": "40 g"
+          },
+          {
+            "nom": "citron",
+            "quantite": "1 pièce"
+          },
+          {
+            "nom": "ail",
+            "quantite": "4 gousses"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "4 c. à soupe"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "q.s."
+          }
+        ],
+        "etapes": [
+          "Préchauffer le four à 200°C. Couper les pommes de terre en quartiers, les mélanger avec l'huile, les gousses d'ail en chemise, sel et poivre, puis enfourner 30 minutes en retournant à mi-cuisson.",
+          "Mélanger le beurre mou avec la chapelure, le persil et la ciboulette ciselés, le zeste du citron, sel et poivre pour former une pâte d'herbes.",
+          "Déposer les filets de truite sur une plaque huilée, répartir la croûte d'herbes sur chaque filet et enfourner 12-15 minutes à 200°C.",
+          "Servir les filets de truite avec les pommes de terre rôties et quelques quartiers de citron."
+        ]
+      },
+      {
+        "jour": "Mercredi",
+        "moment": "midi",
+        "plat": "Club sandwich poulet-bacon-tomate maison",
+        "description": "Un club sandwich généreux avec du poulet rôti, du bacon croustillant, de la tomate et de la laitue, servi avec une salade verte.",
+        "temps_minutes": 20,
+        "ingredients": [
+          {
+            "nom": "escalopes de poulet",
+            "quantite": "400 g"
+          },
+          {
+            "nom": "tranches de bacon",
+            "quantite": "8 pièces"
+          },
+          {
+            "nom": "pain de mie",
+            "quantite": "12 tranches"
+          },
+          {
+            "nom": "tomates",
+            "quantite": "2 pièces"
+          },
+          {
+            "nom": "salade iceberg",
+            "quantite": "1/2 pièce"
+          },
+          {
+            "nom": "mayonnaise",
+            "quantite": "4 c. à soupe"
+          },
+          {
+            "nom": "moutarde de Dijon",
+            "quantite": "2 c. à soupe"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "2 c. à soupe"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "q.s."
+          }
+        ],
+        "etapes": [
+          "Poêler les escalopes de poulet dans l'huile d'olive 4-5 minutes de chaque côté, saler et poivrer. Laisser tiédir et trancher.",
+          "Faire griller le bacon à la poêle jusqu'à ce qu'il soit croustillant. Toaster les tranches de pain de mie.",
+          "Mélanger la mayonnaise et la moutarde, étaler sur les tranches de pain. Monter les clubs sandwich en alternant salade, tomate, poulet et bacon sur 3 niveaux de pain.",
+          "Couper les sandwichs en triangles, maintenir avec un pic et servir avec une salade verte assaisonnée."
+        ]
+      },
+      {
+        "jour": "Mercredi",
+        "moment": "soir",
+        "plat": "Blanquette de veau à l'ancienne, riz blanc",
+        "description": "Un grand classique de la cuisine française : des morceaux de veau tendres mijotés dans une sauce blanche crémeuse aux champignons et carottes.",
+        "temps_minutes": 40,
+        "ingredients": [
+          {
+            "nom": "épaule de veau coupée en morceaux",
+            "quantite": "800 g"
+          },
+          {
+            "nom": "carottes",
+            "quantite": "3 pièces"
+          },
+          {
+            "nom": "champignons de Paris",
+            "quantite": "250 g"
+          },
+          {
+            "nom": "oignon",
+            "quantite": "1 pièce"
+          },
+          {
+            "nom": "bouquet garni (laurier, thym)",
+            "quantite": "1 pièce"
+          },
+          {
+            "nom": "beurre",
+            "quantite": "40 g"
+          },
+          {
+            "nom": "farine",
+            "quantite": "30 g"
+          },
+          {
+            "nom": "crème fraîche épaisse",
+            "quantite": "150 ml"
+          },
+          {
+            "nom": "jaune d'œuf",
+            "quantite": "1"
+          },
+          {
+            "nom": "jus de citron",
+            "quantite": "1 c. à soupe"
+          },
+          {
+            "nom": "riz long grain",
+            "quantite": "300 g"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "q.s."
+          }
+        ],
+        "etapes": [
+          "Mettre le veau dans une grande casserole avec l'oignon, les carottes coupées en rondelles, le bouquet garni. Couvrir d'eau froide, porter à ébullition, écumer puis laisser mijoter 25-30 minutes.",
+          "Faire sauter les champignons émincés au beurre dans une poêle séparée. Cuire le riz selon les indications du paquet.",
+          "Préparer un roux avec le beurre et la farine, mouiller progressivement avec 500 ml du bouillon de cuisson filtré, fouetter jusqu'à épaississement. Ajouter les champignons.",
+          "Hors du feu, lier la sauce avec la crème et le jaune d'œuf, ajouter le jus de citron. Remettre le veau et les carottes dans la sauce, réchauffer doucement et servir avec le riz."
+        ]
+      },
+      {
+        "jour": "Jeudi",
+        "moment": "midi",
+        "plat": "Tartines de sardines marinées, tomates et herbes fraîches",
+        "description": "Des tartines croustillantes garnies de sardines à l'huile marinées maison, de tomates fraîches et de persil ciselé.",
+        "temps_minutes": 15,
+        "ingredients": [
+          {
+            "nom": "sardines à l'huile en boîte",
+            "quantite": "3 boîtes (135 g chacune)"
+          },
+          {
+            "nom": "pain de campagne",
+            "quantite": "8 tranches"
+          },
+          {
+            "nom": "tomates",
+            "quantite": "3 pièces"
+          },
+          {
+            "nom": "persil plat",
+            "quantite": "1/2 bouquet"
+          },
+          {
+            "nom": "citron",
+            "quantite": "1 pièce"
+          },
+          {
+            "nom": "câpres",
+            "quantite": "2 c. à soupe"
+          },
+          {
+            "nom": "oignon rouge",
+            "quantite": "1 pièce"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "3 c. à soupe"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "q.s."
+          }
+        ],
+        "etapes": [
+          "Égoutter les sardines et les écraser grossièrement à la fourchette avec un filet de jus de citron, les câpres et un peu d'huile d'olive.",
+          "Émincer finement l'oignon rouge, couper les tomates en dés, ciseler le persil.",
+          "Toaster les tranches de pain de campagne.",
+          "Garnir les tartines de sardines, déposer les tomates en dés, l'oignon rouge et le persil, arroser d'un filet d'huile d'olive et poivrer généreusement."
+        ]
+      },
+      {
+        "jour": "Jeudi",
+        "moment": "soir",
+        "plat": "Côtes de porc à la moutarde et romarin, gratin de pommes de terre et courgettes",
+        "description": "Des côtes de porc marinées à la moutarde et au romarin, dorées à la poêle, accompagnées d'un gratin fondant de pommes de terre et courgettes.",
+        "temps_minutes": 40,
+        "ingredients": [
+          {
+            "nom": "côtes de porc dans le filet",
+            "quantite": "4 pièces"
+          },
+          {
+            "nom": "moutarde à l'ancienne",
+            "quantite": "3 c. à soupe"
+          },
+          {
+            "nom": "romarin frais",
+            "quantite": "2 branches"
+          },
+          {
+            "nom": "ail",
+            "quantite": "2 gousses"
+          },
+          {
+            "nom": "pommes de terre à chair ferme",
+            "quantite": "600 g"
+          },
+          {
+            "nom": "courgettes",
+            "quantite": "2 pièces"
+          },
+          {
+            "nom": "crème fraîche liquide entière",
+            "quantite": "200 ml"
+          },
+          {
+            "nom": "gruyère râpé",
+            "quantite": "80 g"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "3 c. à soupe"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "q.s."
+          }
+        ],
+        "etapes": [
+          "Préchauffer le four à 190°C. Tailler les pommes de terre et les courgettes en fines rondelles, les disposer en couches dans un plat à gratin, saler, poivrer, verser la crème et parsemer de gruyère. Enfourner 30-35 minutes.",
+          "Badigeonner les côtes de porc de moutarde, les parsemer de romarin effeuillé et d'ail émincé. Laisser mariner 10 minutes.",
+          "Faire dorer les côtes de porc à feu vif dans l'huile d'olive, 4-5 minutes de chaque côté.",
+          "Laisser reposer les côtes 3 minutes sous papier aluminium et servir avec le gratin sorti du four."
+        ]
+      },
+      {
+        "jour": "Vendredi",
+        "moment": "midi",
+        "plat": "Pasta e fagioli au jambon et tomates (soupe de pâtes aux haricots)",
+        "description": "Une soupe italienne réconfortante à base de haricots blancs, de petites pâtes et de lardons, parfumée au thym et à la tomate.",
+        "temps_minutes": 30,
+        "ingredients": [
+          {
+            "nom": "lardons fumés",
+            "quantite": "150 g"
+          },
+          {
+            "nom": "haricots blancs en boîte",
+            "quantite": "2 boîtes (400 g chacune)"
+          },
+          {
+            "nom": "tomates concassées en boîte",
+            "quantite": "1 boîte (400 g)"
+          },
+          {
+            "nom": "petites pâtes (ditalini ou coquillettes)",
+            "quantite": "150 g"
+          },
+          {
+            "nom": "oignon",
+            "quantite": "1 pièce"
+          },
+          {
+            "nom": "ail",
+            "quantite": "2 gousses"
+          },
+          {
+            "nom": "thym frais",
+            "quantite": "2 branches"
+          },
+          {
+            "nom": "bouillon de poulet",
+            "quantite": "800 ml"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "3 c. à soupe"
+          },
+          {
+            "nom": "parmesan râpé",
+            "quantite": "40 g"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "q.s."
+          }
+        ],
+        "etapes": [
+          "Faire revenir les lardons dans l'huile d'olive, ajouter l'oignon et l'ail émincés, faire suer 3 minutes.",
+          "Ajouter les tomates concassées, le bouillon et le thym. Porter à ébullition.",
+          "Incorporer les haricots blancs égouttés et les pâtes. Laisser cuire 10-12 minutes à feu moyen en remuant régulièrement.",
+          "Rectifier l'assaisonnement et servir avec un filet d'huile d'olive et du parmesan râpé."
+        ]
+      },
+      {
+        "jour": "Vendredi",
+        "moment": "soir",
+        "plat": "Cabillaud rôti au four en croûte de parmesan et herbes, purée de petits pois",
+        "description": "Des dos de cabillaud couverts d'une croûte dorée au parmesan et aux herbes, servis sur un lit de purée de petits pois fraîche et colorée.",
+        "temps_minutes": 30,
+        "ingredients": [
+          {
+            "nom": "dos de cabillaud",
+            "quantite": "4 pièces (env. 150 g chacun)"
+          },
+          {
+            "nom": "parmesan râpé",
+            "quantite": "60 g"
+          },
+          {
+            "nom": "chapelure",
+            "quantite": "40 g"
+          },
+          {
+            "nom": "persil plat",
+            "quantite": "1/2 bouquet"
+          },
+          {
+            "nom": "beurre mou",
+            "quantite": "30 g"
+          },
+          {
+            "nom": "petits pois surgelés",
+            "quantite": "500 g"
+          },
+          {
+            "nom": "crème fraîche épaisse",
+            "quantite": "80 ml"
+          },
+          {
+            "nom": "menthe fraîche",
+            "quantite": "quelques feuilles"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "2 c. à soupe"
+          },
+          {
+            "nom": "citron",
+            "quantite": "1 pièce"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "q.s."
+          }
+        ],
+        "etapes": [
+          "Préchauffer le four à 200°C. Mélanger le parmesan, la chapelure, le persil ciselé et le beurre mou pour former une pâte.",
+          "Déposer les dos de cabillaud dans un plat huilé, répartir la croûte de parmesan sur chaque morceau, enfourner 15-18 minutes.",
+          "Faire cuire les petits pois dans de l'eau bouillante salée 5 minutes, égoutter et mixer avec la crème et quelques feuilles de menthe. Assaisonner.",
+          "Dresser la purée de petits pois dans les assiettes, poser le cabillaud dessus et servir avec un quartier de citron."
+        ]
+      },
+      {
+        "jour": "Samedi",
+        "moment": "midi",
+        "plat": "Salade de poulet rôti froid aux légumes grillés et pesto maison sans fruits à coque",
+        "description": "Une belle salade de poulet tiède avec des légumes grillés (courgettes, aubergine, tomates) et un pesto à la roquette sans fruits à coque.",
+        "temps_minutes": 35,
+        "ingredients": [
+          {
+            "nom": "escalopes de poulet",
+            "quantite": "500 g"
+          },
+          {
+            "nom": "courgettes",
+            "quantite": "2 pièces"
+          },
+          {
+            "nom": "aubergine",
+            "quantite": "1 pièce"
+          },
+          {
+            "nom": "tomates cerises",
+            "quantite": "200 g"
+          },
+          {
+            "nom": "roquette",
+            "quantite": "80 g"
+          },
+          {
+            "nom": "parmesan en bloc",
+            "quantite": "40 g"
+          },
+          {
+            "nom": "basilic frais",
+            "quantite": "1 bouquet"
+          },
+          {
+            "nom": "ail",
+            "quantite": "1 gousse"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "8 c. à soupe"
+          },
+          {
+            "nom": "jus de citron",
+            "quantite": "2 c. à soupe"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "q.s."
+          }
+        ],
+        "etapes": [
+          "Couper les courgettes et l'aubergine en tranches, les badigeonner d'huile d'olive, saler, poivrer et les griller sur une plancha ou poêle grill 3-4 minutes de chaque côté.",
+          "Poêler les escalopes de poulet dans l'huile d'olive 5 minutes de chaque côté, laisser tiédir et trancher.",
+          "Préparer le pesto : mixer le basilic, la roquette, le parmesan, l'ail et l'huile d'olive jusqu'à obtenir une sauce lisse. Ajouter le jus de citron, saler et poivrer.",
+          "Dresser la salade avec les légumes grillés, le poulet tranché, les tomates cerises et napper généreusement de pesto."
+        ]
+      },
+      {
+        "jour": "Samedi",
+        "moment": "soir",
+        "plat": "Gigot d'agneau rôti au four, haricots verts à l'ail et tomates cerises rôties",
+        "description": "Un gigot d'agneau parfumé à l'ail et au romarin, rôti lentement au four pour une chair fondante, accompagné de haricots verts sautés à l'ail.",
+        "temps_minutes": 40,
+        "ingredients": [
+          {
+            "nom": "gigot d'agneau raccourci (ou selle)",
+            "quantite": "1,2 kg"
+          },
+          {
+            "nom": "ail",
+            "quantite": "6 gousses"
+          },
+          {
+            "nom": "romarin frais",
+            "quantite": "3 branches"
+          },
+          {
+            "nom": "thym frais",
+            "quantite": "2 branches"
+          },
+          {
+            "nom": "haricots verts frais ou surgelés",
+            "quantite": "600 g"
+          },
+          {
+            "nom": "tomates cerises",
+            "quantite": "250 g"
+          },
+          {
+            "nom": "beurre",
+            "quantite": "30 g"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "4 c. à soupe"
+          },
+          {
+            "nom": "moutarde de Dijon",
+            "quantite": "2 c. à soupe"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "q.s."
+          }
+        ],
+        "etapes": [
+          "Préchauffer le four à 220°C. Piquer le gigot avec des lardons d'ail, le badigeonner de moutarde, d'huile d'olive, parsemer de romarin et thym, saler et poivrer.",
+          "Saisir le gigot dans une cocotte allant au four à feu vif 5 minutes de chaque côté, puis enfourner à 200°C pendant 25-30 minutes (selon la cuisson souhaitée). Laisser reposer 10 minutes sous papier aluminium.",
+          "Blanchir les haricots verts 5 minutes dans l'eau bouillante salée, puis les sauter à la poêle avec le beurre et l'ail émincé 3 minutes.",
+          "Rôtir les tomates cerises 10 minutes au four sur la plaque avec le gigot. Trancher le gigot et servir avec les haricots verts et les tomates rôties."
+        ]
+      },
+      {
+        "jour": "Dimanche",
+        "moment": "midi",
+        "plat": "Flammekueche (tarte flambée) au jambon et oignons caramélisés",
+        "description": "Une tarte flambée alsacienne fine et croustillante garnie de crème fraîche, d'oignons fondants caramélisés et de lardons fumés.",
+        "temps_minutes": 35,
+        "ingredients": [
+          {
+            "nom": "pâte à pain ou pâte à pizza (prête à l'emploi)",
+            "quantite": "500 g"
+          },
+          {
+            "nom": "crème fraîche épaisse",
+            "quantite": "300 ml"
+          },
+          {
+            "nom": "fromage blanc",
+            "quantite": "150 g"
+          },
+          {
+            "nom": "oignons",
+            "quantite": "3 pièces"
+          },
+          {
+            "nom": "lardons fumés",
+            "quantite": "200 g"
+          },
+          {
+            "nom": "jambon blanc",
+            "quantite": "150 g"
+          },
+          {
+            "nom": "beurre",
+            "quantite": "20 g"
+          },
+          {
+            "nom": "muscade",
+            "quantite": "1 pincée"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "q.s."
+          }
+        ],
+        "etapes": [
+          "Préchauffer le four à 240°C (chaleur maximale). Faire fondre les oignons émincés dans le beurre à feu doux 15 minutes jusqu'à ce qu'ils soient bien caramélisés.",
+          "Mélanger la crème fraîche et le fromage blanc, assaisonner de sel, poivre et muscade.",
+          "Étaler finement la pâte en 2 rectangles sur des plaques farinées, étaler la crème, répartir les oignons caramélisés, les lardons et le jambon coupé en lanières.",
+          "Enfourner 10-12 minutes jusqu'à ce que les bords soient bien dorés et croustillants. Servir immédiatement avec une salade verte."
+        ]
+      },
+      {
+        "jour": "Dimanche",
+        "moment": "soir",
+        "plat": "Filets de sole meunière au beurre noisette, riz pilaf et épinards à la crème",
+        "description": "Des filets de sole dorés à la poêle dans un beurre noisette parfumé au citron, servis avec un riz pilaf et des épinards fondants à la crème.",
+        "temps_minutes": 30,
+        "ingredients": [
+          {
+            "nom": "filets de sole",
+            "quantite": "8 pièces (env. 80 g chacun)"
+          },
+          {
+            "nom": "farine",
+            "quantite": "60 g"
+          },
+          {
+            "nom": "beurre",
+            "quantite": "80 g"
+          },
+          {
+            "nom": "persil plat",
+            "quantite": "1/2 bouquet"
+          },
+          {
+            "nom": "citron",
+            "quantite": "2 pièces"
+          },
+          {
+            "nom": "riz basmati",
+            "quantite": "300 g"
+          },
+          {
+            "nom": "bouillon de volaille",
+            "quantite": "500 ml"
+          },
+          {
+            "nom": "épinards frais ou surgelés",
+            "quantite": "400 g"
+          },
+          {
+            "nom": "crème fraîche épaisse",
+            "quantite": "100 ml"
+          },
+          {
+            "nom": "ail",
+            "quantite": "1 gousse"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "q.s."
+          }
+        ],
+        "etapes": [
+          "Préparer le riz pilaf : faire revenir le riz dans une noix de beurre, mouiller avec le bouillon chaud, couvrir et cuire 12 minutes à feu doux.",
+          "Faire fondre les épinards dans une poêle avec l'ail, ajouter la crème fraîche, saler, poivrer et laisser mijoter 5 minutes.",
+          "Fariner légèrement les filets de sole, les poêler dans 40 g de beurre moussant 2-3 minutes de chaque côté. Réserver au chaud.",
+          "Dans la même poêle, faire fondre le reste du beurre jusqu'à ce qu'il prenne une couleur noisette, ajouter le jus de citron et le persil ciselé, napper les filets de sole et servir avec le riz pilaf et les épinards."
+        ]
+      }
+    ],
+    "liste_courses": [
+      {
+        "rayon": "Viandes & poissons",
+        "items": [
+          {
+            "nom": "pavés de thon frais",
+            "quantite": "600 g"
+          },
+          {
+            "nom": "magrets de canard",
+            "quantite": "2 pièces (env. 700 g total)"
+          },
+          {
+            "nom": "saucisses italiennes douces",
+            "quantite": "400 g"
+          },
+          {
+            "nom": "filets de truite saumonée",
+            "quantite": "4 pièces (env. 600 g)"
+          },
+          {
+            "nom": "escalopes de poulet",
+            "quantite": "900 g (400 g club sandwich + 500 g salade samedi)"
+          },
+          {
+            "nom": "épaule de veau en morceaux",
+            "quantite": "800 g"
+          },
+          {
+            "nom": "côtes de porc dans le filet",
+            "quantite": "4 pièces"
+          },
+          {
+            "nom": "dos de cabillaud",
+            "quantite": "4 pièces (env. 600 g)"
+          },
+          {
+            "nom": "gigot d'agneau raccourci",
+            "quantite": "1,2 kg"
+          },
+          {
+            "nom": "filets de sole",
+            "quantite": "8 pièces (env. 640 g)"
+          },
+          {
+            "nom": "lardons fumés",
+            "quantite": "350 g (150 g pasta + 200 g flammekueche)"
+          },
+          {
+            "nom": "jambon blanc",
+            "quantite": "150 g"
+          },
+          {
+            "nom": "bacon (tranches)",
+            "quantite": "8 tranches"
+          },
+          {
+            "nom": "sardines à l'huile en boîte (135 g)",
+            "quantite": "3 boîtes"
+          },
+          {
+            "nom": "anchois à l'huile en filets",
+            "quantite": "1 petite boîte (8 filets)"
+          }
+        ]
+      },
+      {
+        "rayon": "Fruits & légumes",
+        "items": [
+          {
+            "nom": "tomates mûres",
+            "quantite": "1 kg"
+          },
+          {
+            "nom": "tomates cerises",
+            "quantite": "700 g (250 g salade niçoise + 200 g tartines sardines + 250 g gigot)"
+          },
+          {
+            "nom": "tomates (rondes)",
+            "quantite": "5 pièces (2 club sandwich + 3 tartines sardines)"
+          },
+          {
+            "nom": "patates douces",
+            "quantite": "800 g"
+          },
+          {
+            "nom": "pommes de terre à chair ferme",
+            "quantite": "1,4 kg (800 g truite + 600 g côtes de porc)"
+          },
+          {
+            "nom": "haricots verts frais ou surgelés",
+            "quantite": "900 g (300 g salade niçoise + 600 g gigot)"
+          },
+          {
+            "nom": "champignons de Paris",
+            "quantite": "250 g"
+          },
+          {
+            "nom": "carottes",
+            "quantite": "3 pièces"
+          },
+          {
+            "nom": "courgettes",
+            "quantite": "4 pièces (2 gratin côtes de porc + 2 salade poulet samedi)"
+          },
+          {
+            "nom": "aubergine",
+            "quantite": "1 pièce"
+          },
+          {
+            "nom": "oignons",
+            "quantite": "7 pièces (1 soupe tomates + 1 pasta + 1 blanquette + 3 flammekueche + 1 oignon rouge sardines)"
+          },
+          {
+            "nom": "oignon rouge",
+            "quantite": "1 pièce"
+          },
+          {
+            "nom": "échalotes",
+            "quantite": "2 pièces"
+          },
+          {
+            "nom": "ail",
+            "quantite": "2 têtes (nombreuses utilisations)"
+          },
+          {
+            "nom": "salade romaine",
+            "quantite": "1 pièce"
+          },
+          {
+            "nom": "salade iceberg",
+            "quantite": "1 pièce"
+          },
+          {
+            "nom": "salade verte (frisée ou laitue)",
+            "quantite": "2 pièces (club sandwich + flammekueche)"
+          },
+          {
+            "nom": "roquette",
+            "quantite": "80 g"
+          },
+          {
+            "nom": "persil plat",
+            "quantite": "3 bouquets"
+          },
+          {
+            "nom": "basilic frais",
+            "quantite": "2 bouquets"
+          },
+          {
+            "nom": "ciboulette",
+            "quantite": "1 bouquet"
+          },
+          {
+            "nom": "menthe fraîche",
+            "quantite": "1 bouquet"
+          },
+          {
+            "nom": "romarin frais",
+            "quantite": "5 branches"
+          },
+          {
+            "nom": "thym frais",
+            "quantite": "4 branches"
+          },
+          {
+            "nom": "citrons",
+            "quantite": "7 pièces"
+          },
+          {
+            "nom": "épinards frais ou surgelés",
+            "quantite": "400 g"
+          },
+          {
+            "nom": "petits pois surgelés",
+            "quantite": "500 g"
+          }
+        ]
+      },
+      {
+        "rayon": "Produits laitiers & œufs",
+        "items": [
+          {
+            "nom": "œufs",
+            "quantite": "9 (4 salade niçoise + 1 jaune blanquette + 4 flammekueche pour fromage blanc optionnel)"
+          },
+          {
+            "nom": "beurre",
+            "quantite": "400 g"
+          },
+          {
+            "nom": "crème fraîche épaisse",
+            "quantite": "900 ml (magret + blanquette + truite + gratin + cabillaud + épinards + flammekueche)"
+          },
+          {
+            "nom": "crème fraîche liquide entière",
+            "quantite": "200 ml (gratin côtes de porc)"
+          },
+          {
+            "nom": "fromage blanc",
+            "quantite": "150 g"
+          },
+          {
+            "nom": "gruyère râpé",
+            "quantite": "80 g"
+          },
+          {
+            "nom": "parmesan râpé",
+            "quantite": "140 g (pasta + cabillaud + pesto + salade samedi)"
+          },
+          {
+            "nom": "parmesan en bloc",
+            "quantite": "40 g"
+          }
+        ]
+      },
+      {
+        "rayon": "Épicerie",
+        "items": [
+          {
+            "nom": "haricots blancs en boîte (400 g)",
+            "quantite": "2 boîtes"
+          },
+          {
+            "nom": "tomates concassées en boîte (400 g)",
+            "quantite": "1 boîte"
+          },
+          {
+            "nom": "concentré de tomates",
+            "quantite": "1 tube ou petite boîte"
+          },
+          {
+            "nom": "olives noires",
+            "quantite": "80 g"
+          },
+          {
+            "nom": "câpres",
+            "quantite": "1 petit pot"
+          },
+          {
+            "nom": "moutarde de Dijon",
+            "quantite": "1 pot"
+          },
+          {
+            "nom": "moutarde à l'ancienne",
+            "quantite": "1 pot"
+          },
+          {
+            "nom": "mayonnaise",
+            "quantite": "1 petit pot"
+          },
+          {
+            "nom": "confiture de groseilles ou gelée de fruits rouges",
+            "quantite": "1 petit pot"
+          },
+          {
+            "nom": "fond de veau",
+            "quantite": "1 bocal ou dosettes"
+          },
+          {
+            "nom": "bouillon de poulet (cubes ou liquide)",
+            "quantite": "1,3 litre (pasta + riz pilaf)"
+          },
+          {
+            "nom": "bouillon de légumes",
+            "quantite": "400 ml"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "1 bouteille (500 ml)"
+          },
+          {
+            "nom": "vinaigre de vin rouge",
+            "quantite": "1 petite bouteille"
+          },
+          {
+            "nom": "vinaigre balsamique",
+            "quantite": "1 petite bouteille"
+          },
+          {
+            "nom": "chapelure",
+            "quantite": "100 g"
+          },
+          {
+            "nom": "farine",
+            "quantite": "120 g"
+          },
+          {
+            "nom": "riz long grain",
+            "quantite": "300 g"
+          },
+          {
+            "nom": "riz basmati",
+            "quantite": "300 g"
+          },
+          {
+            "nom": "petites pâtes (ditalini ou coquillettes)",
+            "quantite": "150 g"
+          },
+          {
+            "nom": "tagliatelles ou pâtes longues",
+            "quantite": "0 g (non requis cette semaine)"
+          },
+          {
+            "nom": "pain de mie",
+            "quantite": "1 paquet (12 tranches)"
+          },
+          {
+            "nom": "pain de campagne",
+            "quantite": "12 tranches (soupe tomates + tartines sardines)"
+          },
+          {
+            "nom": "pâte à pizza prête à l'emploi",
+            "quantite": "500 g"
+          },
+          {
+            "nom": "muscade",
+            "quantite": "1 unité"
+          },
+          {
+            "nom": "laurier",
+            "quantite": "2 feuilles"
+          },
+          {
+            "nom": "sel fin",
+            "quantite": "1 boîte"
+          },
+          {
+            "nom": "poivre noir en moulin",
+            "quantite": "1 moulin"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "semaine_du": "2026-11-15",
     "menus": [
       {
@@ -12388,971 +13509,6 @@
           {
             "nom": "sel, poivre",
             "quantite": "à goût"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "semaine_du": "2026-08-30",
-    "menus": [
-      {
-        "jour": "Lundi",
-        "moment": "midi",
-        "plat": "Wrap au jambon, fromage et crudités",
-        "description": "Des wraps garnis de jambon, emmental râpé, laitue et tomates, rapides à assembler pour un déjeuner léger.",
-        "temps_minutes": 15,
-        "ingredients": [
-          {
-            "nom": "tortillas de blé",
-            "quantite": "4 grandes"
-          },
-          {
-            "nom": "jambon blanc",
-            "quantite": "200 g"
-          },
-          {
-            "nom": "emmental râpé",
-            "quantite": "100 g"
-          },
-          {
-            "nom": "laitue",
-            "quantite": "4 feuilles"
-          },
-          {
-            "nom": "tomates",
-            "quantite": "2"
-          },
-          {
-            "nom": "moutarde",
-            "quantite": "2 c. à soupe"
-          },
-          {
-            "nom": "crème fraîche épaisse",
-            "quantite": "4 c. à soupe"
-          }
-        ],
-        "etapes": [
-          "Laver et émincer la laitue, couper les tomates en rondelles.",
-          "Mélanger la crème fraîche et la moutarde, étaler ce mélange sur chaque tortilla.",
-          "Disposer le jambon, l'emmental, la laitue et les tomates sur chaque tortilla.",
-          "Rouler fermement les wraps, couper en deux en biais et servir aussitôt."
-        ]
-      },
-      {
-        "jour": "Lundi",
-        "moment": "soir",
-        "plat": "Saumon en papillote à la crème citronnée, courgettes et riz basmati",
-        "description": "Des pavés de saumon cuits en papillote avec une sauce citronnée légère et des courgettes fondantes, servis avec du riz basmati.",
-        "temps_minutes": 35,
-        "ingredients": [
-          {
-            "nom": "pavés de saumon",
-            "quantite": "4 (environ 150 g chacun)"
-          },
-          {
-            "nom": "courgettes",
-            "quantite": "2"
-          },
-          {
-            "nom": "crème fraîche liquide entière",
-            "quantite": "15 cl"
-          },
-          {
-            "nom": "citron",
-            "quantite": "1"
-          },
-          {
-            "nom": "aneth séché",
-            "quantite": "1 c. à café"
-          },
-          {
-            "nom": "riz basmati",
-            "quantite": "300 g"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "2 c. à soupe"
-          },
-          {
-            "nom": "sel et poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Préchauffer le four à 200 °C. Lancer la cuisson du riz basmati dans une casserole d'eau salée.",
-          "Couper les courgettes en rondelles. Découper 4 feuilles de papier cuisson, disposer les courgettes au centre de chacune.",
-          "Poser un pavé de saumon sur les courgettes, arroser de crème, d'un filet de citron, d'aneth, de sel et de poivre. Fermer les papillotes.",
-          "Enfourner 18 à 20 minutes. Servir les papillotes ouvertes avec le riz basmati."
-        ]
-      },
-      {
-        "jour": "Mardi",
-        "moment": "midi",
-        "plat": "Salade verte aux lardons et œufs pochés",
-        "description": "Une salade composée classique avec des lardons croustillants, des œufs pochés et une vinaigrette à la moutarde.",
-        "temps_minutes": 20,
-        "ingredients": [
-          {
-            "nom": "lardons fumés",
-            "quantite": "150 g"
-          },
-          {
-            "nom": "mélange de salades (frisée, batavia)",
-            "quantite": "1 sachet (200 g)"
-          },
-          {
-            "nom": "œufs",
-            "quantite": "4"
-          },
-          {
-            "nom": "vinaigre blanc",
-            "quantite": "3 c. à soupe"
-          },
-          {
-            "nom": "moutarde de Dijon",
-            "quantite": "1 c. à café"
-          },
-          {
-            "nom": "huile de tournesol",
-            "quantite": "3 c. à soupe"
-          },
-          {
-            "nom": "sel et poivre",
-            "quantite": "selon goût"
-          },
-          {
-            "nom": "pain de campagne",
-            "quantite": "4 tranches"
-          }
-        ],
-        "etapes": [
-          "Faire revenir les lardons à sec dans une poêle jusqu'à ce qu'ils soient dorés. Réserver.",
-          "Porter une casserole d'eau vinaigrée à frémissement et pocher les œufs 3 minutes. Égoutter.",
-          "Préparer la vinaigrette avec moutarde, vinaigre, huile, sel et poivre. Mélanger avec la salade.",
-          "Répartir la salade dans les assiettes, garnir de lardons et d'un œuf poché. Servir avec les tranches de pain grillé."
-        ]
-      },
-      {
-        "jour": "Mardi",
-        "moment": "soir",
-        "plat": "Poulet rôti aux herbes de Provence et pommes de terre fondantes",
-        "description": "Des morceaux de poulet dorés au four avec des pommes de terre et des herbes de Provence pour un plat familial savoureux.",
-        "temps_minutes": 40,
-        "ingredients": [
-          {
-            "nom": "morceaux de poulet (cuisses et hauts de cuisse)",
-            "quantite": "1,2 kg"
-          },
-          {
-            "nom": "pommes de terre",
-            "quantite": "800 g"
-          },
-          {
-            "nom": "herbes de Provence",
-            "quantite": "2 c. à café"
-          },
-          {
-            "nom": "ail",
-            "quantite": "4 gousses"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "4 c. à soupe"
-          },
-          {
-            "nom": "sel et poivre",
-            "quantite": "selon goût"
-          },
-          {
-            "nom": "thym frais",
-            "quantite": "4 branches"
-          }
-        ],
-        "etapes": [
-          "Préchauffer le four à 200 °C. Éplucher et couper les pommes de terre en quartiers. Écraser les gousses d'ail en chemise.",
-          "Disposer les morceaux de poulet et les pommes de terre dans un grand plat. Arroser d'huile d'olive, saupoudrer d'herbes de Provence, ajouter l'ail et le thym.",
-          "Assaisonner généreusement de sel et poivre. Mélanger pour bien enrober.",
-          "Enfourner 35 à 40 minutes en retournant les morceaux à mi-cuisson. Servir directement dans le plat."
-        ]
-      },
-      {
-        "jour": "Mercredi",
-        "moment": "midi",
-        "plat": "Soupe de tomates maison au chorizo et croûtons",
-        "description": "Une soupe de tomates veloutée et parfumée, relevée par le chorizo et servie avec des croûtons croustillants.",
-        "temps_minutes": 30,
-        "ingredients": [
-          {
-            "nom": "tomates concassées en boîte",
-            "quantite": "2 boîtes (800 g)"
-          },
-          {
-            "nom": "chorizo doux",
-            "quantite": "100 g"
-          },
-          {
-            "nom": "oignon",
-            "quantite": "1"
-          },
-          {
-            "nom": "ail",
-            "quantite": "2 gousses"
-          },
-          {
-            "nom": "bouillon de légumes",
-            "quantite": "50 cl"
-          },
-          {
-            "nom": "concentré de tomates",
-            "quantite": "1 c. à soupe"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "2 c. à soupe"
-          },
-          {
-            "nom": "pain de campagne",
-            "quantite": "4 tranches"
-          },
-          {
-            "nom": "sel et poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Émincer l'oignon et l'ail, couper le chorizo en rondelles. Faire revenir l'oignon et l'ail dans l'huile d'olive 3 minutes.",
-          "Ajouter les tomates concassées, le concentré et le bouillon. Porter à ébullition puis laisser mijoter 15 minutes.",
-          "Mixer la soupe jusqu'à obtenir un velouté lisse. Faire rissoler les rondelles de chorizo 2 minutes dans la poêle.",
-          "Griller les tranches de pain. Servir la soupe chaude garnie de chorizo et de croûtons."
-        ]
-      },
-      {
-        "jour": "Mercredi",
-        "moment": "soir",
-        "plat": "Escalopes de dinde panées, purée maison et haricots verts",
-        "description": "Des escalopes de dinde panées dorées à la poêle, accompagnées d'une purée de pommes de terre maison et de haricots verts.",
-        "temps_minutes": 35,
-        "ingredients": [
-          {
-            "nom": "escalopes de dinde",
-            "quantite": "4 (environ 150 g chacune)"
-          },
-          {
-            "nom": "chapelure",
-            "quantite": "100 g"
-          },
-          {
-            "nom": "œufs",
-            "quantite": "2"
-          },
-          {
-            "nom": "farine",
-            "quantite": "50 g"
-          },
-          {
-            "nom": "pommes de terre",
-            "quantite": "700 g"
-          },
-          {
-            "nom": "beurre",
-            "quantite": "50 g"
-          },
-          {
-            "nom": "lait entier",
-            "quantite": "10 cl"
-          },
-          {
-            "nom": "haricots verts surgelés",
-            "quantite": "400 g"
-          },
-          {
-            "nom": "huile de tournesol",
-            "quantite": "4 c. à soupe"
-          },
-          {
-            "nom": "sel et poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Éplucher et cuire les pommes de terre à l'eau salée 20 minutes. Cuire les haricots verts en parallèle selon les instructions.",
-          "Préparer la panure : tremper chaque escalope dans la farine, puis dans l'œuf battu, puis dans la chapelure.",
-          "Faire dorer les escalopes panées dans l'huile chaude, 4 minutes de chaque côté, jusqu'à belle coloration.",
-          "Écraser les pommes de terre avec le beurre et le lait chaud. Assaisonner. Servir les escalopes avec la purée et les haricots verts."
-        ]
-      },
-      {
-        "jour": "Jeudi",
-        "moment": "midi",
-        "plat": "Salade de riz au thon, maïs, tomates et olives",
-        "description": "Une salade de riz complète et colorée avec du thon en boîte, des légumes croquants et une vinaigrette au citron.",
-        "temps_minutes": 20,
-        "ingredients": [
-          {
-            "nom": "riz long grain cuit (ou à cuire)",
-            "quantite": "300 g (poids cru)"
-          },
-          {
-            "nom": "thon en boîte au naturel",
-            "quantite": "2 boîtes (320 g égouttés)"
-          },
-          {
-            "nom": "maïs en boîte",
-            "quantite": "1 petite boîte (200 g égouttés)"
-          },
-          {
-            "nom": "tomates cerises",
-            "quantite": "200 g"
-          },
-          {
-            "nom": "olives noires dénoyautées",
-            "quantite": "80 g"
-          },
-          {
-            "nom": "citron",
-            "quantite": "1"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "3 c. à soupe"
-          },
-          {
-            "nom": "persil frais",
-            "quantite": "1 bouquet"
-          },
-          {
-            "nom": "sel et poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Cuire le riz dans une grande casserole d'eau salée selon les indications. Égoutter et laisser refroidir.",
-          "Couper les tomates cerises en deux. Égoutter le thon et le maïs. Ciseler le persil.",
-          "Préparer la vinaigrette avec le jus de citron, l'huile d'olive, le sel et le poivre.",
-          "Mélanger le riz avec tous les ingrédients et la vinaigrette. Servir frais ou à température ambiante."
-        ]
-      },
-      {
-        "jour": "Jeudi",
-        "moment": "soir",
-        "plat": "Bœuf bourguignon express et tagliatelles fraîches",
-        "description": "Un bœuf bourguignon simplifié mijoté avec des champignons et du vin rouge, servi sur un lit de tagliatelles fraîches.",
-        "temps_minutes": 40,
-        "ingredients": [
-          {
-            "nom": "bœuf à braiser (paleron) coupé en cubes",
-            "quantite": "700 g"
-          },
-          {
-            "nom": "champignons de Paris",
-            "quantite": "300 g"
-          },
-          {
-            "nom": "lardons fumés",
-            "quantite": "100 g"
-          },
-          {
-            "nom": "vin rouge",
-            "quantite": "25 cl"
-          },
-          {
-            "nom": "bouillon de bœuf",
-            "quantite": "25 cl"
-          },
-          {
-            "nom": "oignons",
-            "quantite": "2"
-          },
-          {
-            "nom": "ail",
-            "quantite": "2 gousses"
-          },
-          {
-            "nom": "concentré de tomates",
-            "quantite": "1 c. à soupe"
-          },
-          {
-            "nom": "farine",
-            "quantite": "1 c. à soupe"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "2 c. à soupe"
-          },
-          {
-            "nom": "tagliatelles fraîches",
-            "quantite": "400 g"
-          },
-          {
-            "nom": "thym",
-            "quantite": "2 branches"
-          },
-          {
-            "nom": "sel et poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Émincer les oignons et l'ail, nettoyer et couper les champignons. Faire dorer les lardons dans l'huile d'olive dans une cocotte, réserver.",
-          "Faire saisir les cubes de bœuf sur toutes leurs faces. Ajouter les oignons et l'ail, faire revenir 2 minutes.",
-          "Saupoudrer de farine, ajouter le concentré, verser le vin et le bouillon. Ajouter les champignons, les lardons et le thym. Couvrir et mijoter 25 minutes à feu moyen.",
-          "Cuire les tagliatelles 3 minutes dans l'eau bouillante salée. Servir le bœuf bourguignon express sur les pâtes."
-        ]
-      },
-      {
-        "jour": "Vendredi",
-        "moment": "midi",
-        "plat": "Crêpes complètes au jambon, œuf et fromage",
-        "description": "Des crêpes de blé garnies à la façon bretonne avec jambon, œuf sur le plat et fromage fondu, pour un déjeuner simple et gourmand.",
-        "temps_minutes": 25,
-        "ingredients": [
-          {
-            "nom": "farine de blé",
-            "quantite": "200 g"
-          },
-          {
-            "nom": "œufs",
-            "quantite": "6 (2 pour la pâte + 4 pour la garniture)"
-          },
-          {
-            "nom": "lait entier",
-            "quantite": "50 cl"
-          },
-          {
-            "nom": "beurre",
-            "quantite": "30 g"
-          },
-          {
-            "nom": "jambon blanc",
-            "quantite": "4 tranches"
-          },
-          {
-            "nom": "emmental râpé",
-            "quantite": "120 g"
-          },
-          {
-            "nom": "sel",
-            "quantite": "1 pincée"
-          }
-        ],
-        "etapes": [
-          "Préparer la pâte à crêpes en mélangeant farine, 2 œufs, lait et sel. Laisser reposer 10 minutes.",
-          "Cuire 4 crêpes dans une poêle beurrée. Garder la crêpe dans la poêle pour la garnir.",
-          "Déposer une tranche de jambon, casser un œuf au centre, parsemer d'emmental. Replier les bords et couvrir jusqu'à cuisson de l'œuf.",
-          "Servir immédiatement, dès que l'œuf est cuit à votre convenance."
-        ]
-      },
-      {
-        "jour": "Vendredi",
-        "moment": "soir",
-        "plat": "Dos de cabillaud rôti sur lit de tomates provençales et pommes de terre vapeur",
-        "description": "Du cabillaud rôti au four sur des tomates à la provençale, servi avec des pommes de terre vapeur et du persil frais.",
-        "temps_minutes": 35,
-        "ingredients": [
-          {
-            "nom": "dos de cabillaud",
-            "quantite": "4 (environ 150 g chacun)"
-          },
-          {
-            "nom": "tomates",
-            "quantite": "4 grosses"
-          },
-          {
-            "nom": "ail",
-            "quantite": "3 gousses"
-          },
-          {
-            "nom": "chapelure",
-            "quantite": "40 g"
-          },
-          {
-            "nom": "persil frais",
-            "quantite": "1 bouquet"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "4 c. à soupe"
-          },
-          {
-            "nom": "pommes de terre",
-            "quantite": "600 g"
-          },
-          {
-            "nom": "sel et poivre",
-            "quantite": "selon goût"
-          },
-          {
-            "nom": "thym",
-            "quantite": "2 branches"
-          }
-        ],
-        "etapes": [
-          "Préchauffer le four à 190 °C. Cuire les pommes de terre à la vapeur 20 minutes.",
-          "Couper les tomates en deux, les disposer dans un plat huilé. Mélanger la chapelure, l'ail écrasé, le persil haché, l'huile, le sel et le poivre. En parsemer les tomates.",
-          "Poser les dos de cabillaud sur les tomates, arroser d'huile d'olive, saler et poivrer. Ajouter le thym.",
-          "Enfourner 18 à 20 minutes. Servir avec les pommes de terre vapeur et parsemer de persil frais."
-        ]
-      },
-      {
-        "jour": "Samedi",
-        "moment": "midi",
-        "plat": "Omelette aux lardons, pommes de terre et herbes fraîches",
-        "description": "Une généreuse omelette paysanne garnie de pommes de terre sautées, de lardons et de ciboulette, idéale pour le déjeuner du week-end.",
-        "temps_minutes": 25,
-        "ingredients": [
-          {
-            "nom": "œufs",
-            "quantite": "8"
-          },
-          {
-            "nom": "lardons fumés",
-            "quantite": "150 g"
-          },
-          {
-            "nom": "pommes de terre",
-            "quantite": "400 g"
-          },
-          {
-            "nom": "ciboulette fraîche",
-            "quantite": "1 bouquet"
-          },
-          {
-            "nom": "beurre",
-            "quantite": "30 g"
-          },
-          {
-            "nom": "huile de tournesol",
-            "quantite": "2 c. à soupe"
-          },
-          {
-            "nom": "sel et poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Éplucher et couper les pommes de terre en petits dés. Les faire sauter dans l'huile pendant 15 minutes à feu moyen jusqu'à dorure.",
-          "Ajouter les lardons aux pommes de terre et faire revenir 3 minutes supplémentaires.",
-          "Battre les œufs avec le sel, le poivre et la ciboulette ciselée. Verser dans la poêle avec le beurre.",
-          "Cuire l'omelette à feu moyen en rabattant les bords, la servir légèrement baveuse ou bien cuite selon les goûts."
-        ]
-      },
-      {
-        "jour": "Samedi",
-        "moment": "soir",
-        "plat": "Côte de veau poêlée au beurre citronné, asperges et gratin de courgettes",
-        "description": "De belles côtes de veau dorées au beurre et finies au citron, accompagnées d'asperges vertes et d'un gratin de courgettes fondant.",
-        "temps_minutes": 40,
-        "ingredients": [
-          {
-            "nom": "côtes de veau",
-            "quantite": "4"
-          },
-          {
-            "nom": "beurre",
-            "quantite": "60 g"
-          },
-          {
-            "nom": "citron",
-            "quantite": "1"
-          },
-          {
-            "nom": "asperges vertes",
-            "quantite": "500 g"
-          },
-          {
-            "nom": "courgettes",
-            "quantite": "3"
-          },
-          {
-            "nom": "crème fraîche épaisse",
-            "quantite": "15 cl"
-          },
-          {
-            "nom": "gruyère râpé",
-            "quantite": "80 g"
-          },
-          {
-            "nom": "ail",
-            "quantite": "1 gousse"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "2 c. à soupe"
-          },
-          {
-            "nom": "sel et poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Préchauffer le four à 180 °C. Couper les courgettes en rondelles, les disposer dans un plat beurré avec l'ail haché. Arroser de crème, couvrir de gruyère et enfourner 25 minutes.",
-          "Casser la base des asperges et les blanchir 5 minutes dans l'eau bouillante salée. Égoutter.",
-          "Saler et poivrer les côtes de veau. Les saisir dans un mélange beurre-huile 5 à 6 minutes de chaque côté.",
-          "Déglacer la poêle avec le jus de citron et le reste de beurre. Napper les côtes de veau. Servir avec les asperges et le gratin de courgettes."
-        ]
-      },
-      {
-        "jour": "Dimanche",
-        "moment": "midi",
-        "plat": "Pizza maison jambon-champignons-mozzarella",
-        "description": "Une pizza maison généreuse garnie de champignons, jambon et mozzarella fondue, sur une pâte dorée et croustillante.",
-        "temps_minutes": 35,
-        "ingredients": [
-          {
-            "nom": "pâte à pizza prête à l'emploi (grande)",
-            "quantite": "2 pâtes"
-          },
-          {
-            "nom": "sauce tomate",
-            "quantite": "200 g"
-          },
-          {
-            "nom": "mozzarella",
-            "quantite": "250 g"
-          },
-          {
-            "nom": "jambon blanc",
-            "quantite": "200 g"
-          },
-          {
-            "nom": "champignons de Paris frais",
-            "quantite": "200 g"
-          },
-          {
-            "nom": "origan séché",
-            "quantite": "1 c. à café"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "2 c. à soupe"
-          },
-          {
-            "nom": "sel et poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Préchauffer le four à 220 °C. Nettoyer et émincer les champignons. Couper le jambon en lanières et la mozzarella en tranches.",
-          "Étaler les pâtes à pizza sur des plaques de cuisson. Répartir la sauce tomate uniformément.",
-          "Disposer les champignons, le jambon et la mozzarella sur chaque pizza. Saupoudrer d'origan, saler, poivrer et arroser d'un filet d'huile d'olive.",
-          "Enfourner 12 à 15 minutes jusqu'à ce que la pâte soit dorée et le fromage fondu. Servir aussitôt."
-        ]
-      },
-      {
-        "jour": "Dimanche",
-        "moment": "soir",
-        "plat": "Filet de bar en croûte d'herbes, tian de légumes provençaux",
-        "description": "Des filets de bar recouverts d'une croûte d'herbes fraîches et parmesan, accompagnés d'un tian de légumes du soleil cuit au four.",
-        "temps_minutes": 40,
-        "ingredients": [
-          {
-            "nom": "filets de bar",
-            "quantite": "4 (environ 150 g chacun)"
-          },
-          {
-            "nom": "persil frais",
-            "quantite": "1 bouquet"
-          },
-          {
-            "nom": "ciboulette fraîche",
-            "quantite": "1/2 bouquet"
-          },
-          {
-            "nom": "parmesan râpé",
-            "quantite": "40 g"
-          },
-          {
-            "nom": "chapelure",
-            "quantite": "40 g"
-          },
-          {
-            "nom": "beurre",
-            "quantite": "30 g"
-          },
-          {
-            "nom": "courgettes",
-            "quantite": "2"
-          },
-          {
-            "nom": "tomates",
-            "quantite": "3"
-          },
-          {
-            "nom": "oignons",
-            "quantite": "2"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "4 c. à soupe"
-          },
-          {
-            "nom": "thym frais",
-            "quantite": "3 branches"
-          },
-          {
-            "nom": "sel et poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Préchauffer le four à 190 °C. Émincer les courgettes, tomates et oignons en rondelles. Les disposer en alternance dans un plat huilé, ajouter le thym, l'huile, le sel et le poivre. Enfourner le tian 25 minutes.",
-          "Mélanger la chapelure, le parmesan, le persil et la ciboulette hachés, le beurre fondu, le sel et le poivre pour obtenir une pâte d'herbes.",
-          "Poser les filets de bar sur une plaque, côté peau vers le bas. Répartir la croûte d'herbes sur chaque filet en pressant légèrement.",
-          "Enfourner le poisson les 12 dernières minutes du tian. Servir les filets de bar sur le tian de légumes chaud."
-        ]
-      }
-    ],
-    "liste_courses": [
-      {
-        "rayon": "Fruits & légumes",
-        "items": [
-          {
-            "nom": "tomates",
-            "quantite": "environ 13 (dont tomates cerises 200g)"
-          },
-          {
-            "nom": "tomates cerises",
-            "quantite": "200 g"
-          },
-          {
-            "nom": "courgettes",
-            "quantite": "7"
-          },
-          {
-            "nom": "pommes de terre",
-            "quantite": "2,5 kg"
-          },
-          {
-            "nom": "champignons de Paris frais",
-            "quantite": "700 g"
-          },
-          {
-            "nom": "asperges vertes",
-            "quantite": "500 g"
-          },
-          {
-            "nom": "laitue / mélange de salades",
-            "quantite": "1 salade + 1 sachet 200 g"
-          },
-          {
-            "nom": "oignons",
-            "quantite": "5"
-          },
-          {
-            "nom": "ail",
-            "quantite": "1 tête (environ 12 gousses)"
-          },
-          {
-            "nom": "citrons",
-            "quantite": "3"
-          },
-          {
-            "nom": "persil frais",
-            "quantite": "3 bouquets"
-          },
-          {
-            "nom": "ciboulette fraîche",
-            "quantite": "1,5 bouquet"
-          },
-          {
-            "nom": "aneth séché",
-            "quantite": "1 petit flacon"
-          },
-          {
-            "nom": "thym frais",
-            "quantite": "1 botte"
-          },
-          {
-            "nom": "herbes de Provence",
-            "quantite": "1 petit flacon"
-          }
-        ]
-      },
-      {
-        "rayon": "Viandes & poissons",
-        "items": [
-          {
-            "nom": "pavés de saumon",
-            "quantite": "4 (environ 600 g)"
-          },
-          {
-            "nom": "morceaux de poulet (cuisses et hauts de cuisse)",
-            "quantite": "1,2 kg"
-          },
-          {
-            "nom": "escalopes de dinde",
-            "quantite": "4 (environ 600 g)"
-          },
-          {
-            "nom": "bœuf à braiser (paleron) en cubes",
-            "quantite": "700 g"
-          },
-          {
-            "nom": "côtes de veau",
-            "quantite": "4"
-          },
-          {
-            "nom": "filets de bar",
-            "quantite": "4 (environ 600 g)"
-          },
-          {
-            "nom": "dos de cabillaud",
-            "quantite": "4 (environ 600 g)"
-          },
-          {
-            "nom": "jambon blanc",
-            "quantite": "600 g (soit environ 8 tranches)"
-          },
-          {
-            "nom": "lardons fumés",
-            "quantite": "400 g"
-          },
-          {
-            "nom": "chorizo doux",
-            "quantite": "100 g"
-          }
-        ]
-      },
-      {
-        "rayon": "Épicerie",
-        "items": [
-          {
-            "nom": "tortillas de blé grandes",
-            "quantite": "4"
-          },
-          {
-            "nom": "riz basmati",
-            "quantite": "300 g"
-          },
-          {
-            "nom": "riz long grain",
-            "quantite": "300 g"
-          },
-          {
-            "nom": "tagliatelles fraîches",
-            "quantite": "400 g"
-          },
-          {
-            "nom": "farine de blé",
-            "quantite": "250 g (200g crêpes + 50g panure)"
-          },
-          {
-            "nom": "chapelure",
-            "quantite": "180 g"
-          },
-          {
-            "nom": "bouillon de légumes (cubes ou briques)",
-            "quantite": "50 cl"
-          },
-          {
-            "nom": "bouillon de bœuf (cubes ou briques)",
-            "quantite": "25 cl"
-          },
-          {
-            "nom": "tomates concassées en boîte",
-            "quantite": "2 boîtes (800 g)"
-          },
-          {
-            "nom": "concentré de tomates",
-            "quantite": "1 petite boîte"
-          },
-          {
-            "nom": "thon en boîte au naturel",
-            "quantite": "2 boîtes (320 g égouttés)"
-          },
-          {
-            "nom": "maïs en boîte",
-            "quantite": "1 petite boîte (200 g)"
-          },
-          {
-            "nom": "olives noires dénoyautées",
-            "quantite": "80 g"
-          },
-          {
-            "nom": "sauce tomate pour pizza",
-            "quantite": "200 g"
-          },
-          {
-            "nom": "pâtes à pizza prêtes à l'emploi grandes",
-            "quantite": "2"
-          },
-          {
-            "nom": "vin rouge",
-            "quantite": "25 cl"
-          },
-          {
-            "nom": "vinaigre blanc",
-            "quantite": "1 bouteille"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "1 bouteille"
-          },
-          {
-            "nom": "huile de tournesol",
-            "quantite": "1 bouteille"
-          },
-          {
-            "nom": "moutarde de Dijon",
-            "quantite": "1 pot"
-          },
-          {
-            "nom": "origan séché",
-            "quantite": "1 flacon"
-          },
-          {
-            "nom": "sel et poivre",
-            "quantite": "selon stock"
-          },
-          {
-            "nom": "haricots verts surgelés",
-            "quantite": "400 g"
-          },
-          {
-            "nom": "pain de campagne",
-            "quantite": "1 miche (environ 10 tranches)"
-          }
-        ]
-      },
-      {
-        "rayon": "Produits laitiers & œufs",
-        "items": [
-          {
-            "nom": "œufs",
-            "quantite": "18 (2 pâte crêpes + 4 garniture + 4 salade + 2 panure + 8 omelette - vérifier les calculs: 20 œufs pour être sûr)"
-          },
-          {
-            "nom": "beurre",
-            "quantite": "200 g"
-          },
-          {
-            "nom": "lait entier",
-            "quantite": "60 cl"
-          },
-          {
-            "nom": "crème fraîche épaisse",
-            "quantite": "30 cl"
-          },
-          {
-            "nom": "crème fraîche liquide entière",
-            "quantite": "15 cl"
-          },
-          {
-            "nom": "emmental râpé",
-            "quantite": "220 g"
-          },
-          {
-            "nom": "gruyère râpé",
-            "quantite": "80 g"
-          },
-          {
-            "nom": "parmesan râpé",
-            "quantite": "40 g"
-          },
-          {
-            "nom": "mozzarella",
-            "quantite": "250 g"
           }
         ]
       }
