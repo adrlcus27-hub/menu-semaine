@@ -1,5 +1,1099 @@
 [
   {
+    "semaine_du": "2026-12-06",
+    "menus": [
+      {
+        "jour": "Lundi",
+        "moment": "midi",
+        "plat": "Salade de lentilles tièdes au saumon poché et herbes fraîches",
+        "description": "Une salade nourrissante de lentilles vertes tièdes avec du saumon poché délicat, relevée de moutarde et de persil.",
+        "temps_minutes": 30,
+        "ingredients": [
+          {
+            "nom": "lentilles vertes du Puy",
+            "quantite": "300 g"
+          },
+          {
+            "nom": "pavés de saumon",
+            "quantite": "4 (environ 600 g)"
+          },
+          {
+            "nom": "moutarde de Dijon",
+            "quantite": "2 cuil. à soupe"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "4 cuil. à soupe"
+          },
+          {
+            "nom": "vinaigre de vin rouge",
+            "quantite": "2 cuil. à soupe"
+          },
+          {
+            "nom": "persil plat frais",
+            "quantite": "1 bouquet"
+          },
+          {
+            "nom": "ciboulette",
+            "quantite": "1 bouquet"
+          },
+          {
+            "nom": "échalotes",
+            "quantite": "2"
+          },
+          {
+            "nom": "laurier",
+            "quantite": "2 feuilles"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "selon goût"
+          }
+        ],
+        "etapes": [
+          "Cuire les lentilles 20 minutes dans l'eau bouillante salée avec le laurier, puis les égoutter et les tiédir.",
+          "Pocher les pavés de saumon 8 minutes dans de l'eau frémissante légèrement salée, puis les égoutter et les émietter grossièrement.",
+          "Préparer la vinaigrette avec la moutarde, le vinaigre, l'huile, les échalotes émincées, le sel et le poivre.",
+          "Mélanger les lentilles tièdes avec la vinaigrette, les herbes ciselées et disposer le saumon par-dessus."
+        ]
+      },
+      {
+        "jour": "Lundi",
+        "moment": "soir",
+        "plat": "Poulet basquaise à la tomate et aux herbes, riz blanc",
+        "description": "Des cuisses de poulet mijotées dans une sauce tomate savoureuse aux herbes provençales, sans poivrons, servies avec du riz blanc.",
+        "temps_minutes": 40,
+        "ingredients": [
+          {
+            "nom": "cuisses de poulet",
+            "quantite": "4"
+          },
+          {
+            "nom": "tomates concassées en boîte",
+            "quantite": "2 boîtes (800 g)"
+          },
+          {
+            "nom": "oignons",
+            "quantite": "2"
+          },
+          {
+            "nom": "ail",
+            "quantite": "4 gousses"
+          },
+          {
+            "nom": "thym",
+            "quantite": "3 branches"
+          },
+          {
+            "nom": "laurier",
+            "quantite": "2 feuilles"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "3 cuil. à soupe"
+          },
+          {
+            "nom": "riz basmati",
+            "quantite": "300 g"
+          },
+          {
+            "nom": "sucre",
+            "quantite": "1 cuil. à café"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "selon goût"
+          }
+        ],
+        "etapes": [
+          "Faire dorer les cuisses de poulet dans l'huile d'olive à feu vif, puis les réserver.",
+          "Faire revenir les oignons émincés et l'ail dans la même poêle, ajouter les tomates concassées, le thym, le laurier, le sucre, saler et poivrer.",
+          "Remettre le poulet dans la sauce, couvrir et laisser mijoter 25 minutes à feu moyen.",
+          "Cuire le riz basmati selon les instructions et servir avec le poulet et sa sauce."
+        ]
+      },
+      {
+        "jour": "Mardi",
+        "moment": "midi",
+        "plat": "Sandwichs au jambon de Paris, fromage fondu et tomates",
+        "description": "Des sandwichs chauds au jambon et fromage grillés au four avec des rondelles de tomates fraîches, rapides et savoureux.",
+        "temps_minutes": 15,
+        "ingredients": [
+          {
+            "nom": "pain de campagne tranché",
+            "quantite": "8 tranches épaisses"
+          },
+          {
+            "nom": "jambon de Paris",
+            "quantite": "8 tranches"
+          },
+          {
+            "nom": "fromage à raclette (ou emmental)",
+            "quantite": "150 g"
+          },
+          {
+            "nom": "tomates",
+            "quantite": "2"
+          },
+          {
+            "nom": "moutarde de Dijon",
+            "quantite": "2 cuil. à soupe"
+          },
+          {
+            "nom": "beurre",
+            "quantite": "20 g"
+          },
+          {
+            "nom": "salade verte (mesclun)",
+            "quantite": "80 g"
+          },
+          {
+            "nom": "vinaigrette",
+            "quantite": "3 cuil. à soupe"
+          }
+        ],
+        "etapes": [
+          "Préchauffer le four en mode gril. Tartiner chaque tranche de pain de moutarde.",
+          "Déposer sur la moitié des tranches : jambon, rondelles de tomates et fromage râpé ou en tranches.",
+          "Refermer les sandwichs, les beurrer légèrement en surface et les passer sous le gril 5 à 7 minutes.",
+          "Servir avec la salade verte assaisonnée."
+        ]
+      },
+      {
+        "jour": "Mardi",
+        "moment": "soir",
+        "plat": "Dos de cabillaud en papillote à la provençale, pommes de terre nouvelles rôties",
+        "description": "Des dos de cabillaud cuits en papillote avec tomates, olives et herbes de Provence, accompagnés de pommes de terre nouvelles rôties à l'ail.",
+        "temps_minutes": 35,
+        "ingredients": [
+          {
+            "nom": "dos de cabillaud",
+            "quantite": "4 (environ 150 g pièce)"
+          },
+          {
+            "nom": "tomates cerises",
+            "quantite": "250 g"
+          },
+          {
+            "nom": "olives noires dénoyautées",
+            "quantite": "80 g"
+          },
+          {
+            "nom": "herbes de Provence",
+            "quantite": "2 cuil. à café"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "4 cuil. à soupe"
+          },
+          {
+            "nom": "citron",
+            "quantite": "1"
+          },
+          {
+            "nom": "ail",
+            "quantite": "3 gousses"
+          },
+          {
+            "nom": "pommes de terre nouvelles",
+            "quantite": "800 g"
+          },
+          {
+            "nom": "thym",
+            "quantite": "2 branches"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "selon goût"
+          }
+        ],
+        "etapes": [
+          "Préchauffer le four à 200°C. Couper les pommes de terre nouvelles en deux, les assaisonner d'huile d'olive, d'ail émincé, de thym, sel et poivre, et enfourner 25 minutes.",
+          "Préparer 4 papillotes : déposer chaque dos de cabillaud sur du papier sulfurisé, ajouter tomates cerises, olives, herbes de Provence, un filet d'huile d'olive et de jus de citron.",
+          "Fermer hermétiquement les papillotes et enfourner avec les pommes de terre les 15 dernières minutes.",
+          "Servir les papillotes directement dans l'assiette avec les pommes de terre rôties."
+        ]
+      },
+      {
+        "jour": "Mercredi",
+        "moment": "midi",
+        "plat": "Omelette au jambon et aux fines herbes, salade de tomates",
+        "description": "Une omelette baveuse généreuse garnie de jambon et d'herbes fraîches, accompagnée d'une salade de tomates à l'huile d'olive.",
+        "temps_minutes": 15,
+        "ingredients": [
+          {
+            "nom": "œufs",
+            "quantite": "10"
+          },
+          {
+            "nom": "jambon de Paris",
+            "quantite": "4 tranches"
+          },
+          {
+            "nom": "persil plat frais",
+            "quantite": "1/2 bouquet"
+          },
+          {
+            "nom": "ciboulette",
+            "quantite": "1/2 bouquet"
+          },
+          {
+            "nom": "beurre",
+            "quantite": "30 g"
+          },
+          {
+            "nom": "tomates",
+            "quantite": "4"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "2 cuil. à soupe"
+          },
+          {
+            "nom": "vinaigre balsamique",
+            "quantite": "1 cuil. à soupe"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "selon goût"
+          }
+        ],
+        "etapes": [
+          "Battre les œufs en omelette avec sel, poivre et herbes ciselées. Couper le jambon en dés.",
+          "Faire fondre le beurre dans une grande poêle, verser les œufs battus et incorporer les dés de jambon.",
+          "Cuire à feu moyen en repliant légèrement les bords, laisser baveuse à cœur puis plier et servir.",
+          "Couper les tomates en quartiers et les assaisonner d'huile d'olive, vinaigre balsamique, sel et poivre."
+        ]
+      },
+      {
+        "jour": "Mercredi",
+        "moment": "soir",
+        "plat": "Côtelettes d'agneau grillées au romarin, gratin de pommes de terre et carottes",
+        "description": "Des côtelettes d'agneau marinées au romarin et à l'ail, grillées à la poêle, accompagnées d'un gratin réconfortant de pommes de terre et carottes.",
+        "temps_minutes": 40,
+        "ingredients": [
+          {
+            "nom": "côtelettes d'agneau",
+            "quantite": "8 (2 par personne)"
+          },
+          {
+            "nom": "romarin frais",
+            "quantite": "3 branches"
+          },
+          {
+            "nom": "ail",
+            "quantite": "4 gousses"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "3 cuil. à soupe"
+          },
+          {
+            "nom": "pommes de terre",
+            "quantite": "600 g"
+          },
+          {
+            "nom": "carottes",
+            "quantite": "3"
+          },
+          {
+            "nom": "crème fraîche épaisse",
+            "quantite": "200 ml"
+          },
+          {
+            "nom": "gruyère râpé",
+            "quantite": "80 g"
+          },
+          {
+            "nom": "beurre",
+            "quantite": "20 g"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "selon goût"
+          }
+        ],
+        "etapes": [
+          "Préchauffer le four à 190°C. Éplucher et trancher finement les pommes de terre et les carottes, les disposer en couches dans un plat beurré, assaisonner, napper de crème et couvrir de gruyère râpé.",
+          "Enfourner le gratin 30 minutes jusqu'à ce qu'il soit doré et les légumes tendres.",
+          "Mariner les côtelettes d'agneau avec l'huile d'olive, le romarin effeuillé, l'ail écrasé, le sel et le poivre pendant 10 minutes.",
+          "Griller les côtelettes à la poêle bien chaude 3 à 4 minutes de chaque côté et servir avec le gratin chaud."
+        ]
+      },
+      {
+        "jour": "Jeudi",
+        "moment": "midi",
+        "plat": "Velouté de carottes au gingembre et lait de coco, toast de pain au saumon fumé",
+        "description": "Un velouté doux et parfumé de carottes au gingembre et lait de coco, servi avec des toasts de saumon fumé.",
+        "temps_minutes": 25,
+        "ingredients": [
+          {
+            "nom": "carottes",
+            "quantite": "700 g"
+          },
+          {
+            "nom": "gingembre frais",
+            "quantite": "2 cm"
+          },
+          {
+            "nom": "lait de coco",
+            "quantite": "200 ml"
+          },
+          {
+            "nom": "bouillon de légumes",
+            "quantite": "800 ml"
+          },
+          {
+            "nom": "oignon",
+            "quantite": "1"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "2 cuil. à soupe"
+          },
+          {
+            "nom": "saumon fumé",
+            "quantite": "150 g"
+          },
+          {
+            "nom": "pain de campagne",
+            "quantite": "4 tranches"
+          },
+          {
+            "nom": "crème fraîche",
+            "quantite": "2 cuil. à soupe"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "selon goût"
+          }
+        ],
+        "etapes": [
+          "Faire revenir l'oignon émincé dans l'huile d'olive, ajouter les carottes pelées et coupées en rondelles et le gingembre râpé.",
+          "Verser le bouillon chaud, couvrir et cuire 15 minutes jusqu'à ce que les carottes soient tendres.",
+          "Mixer finement, incorporer le lait de coco et rectifier l'assaisonnement.",
+          "Toaster les tranches de pain, les garnir de saumon fumé et servir avec le velouté agrémenté d'une cuillère de crème."
+        ]
+      },
+      {
+        "jour": "Jeudi",
+        "moment": "soir",
+        "plat": "Steak haché de bœuf façon burger maison, frites au four et salade",
+        "description": "Des burgers maison avec steaks hachés juteux, cheddar fondant, tomates et cornichons, accompagnés de frites au four dorées.",
+        "temps_minutes": 35,
+        "ingredients": [
+          {
+            "nom": "steaks hachés bœuf (15% MG)",
+            "quantite": "4 (150 g pièce)"
+          },
+          {
+            "nom": "buns à burger",
+            "quantite": "4"
+          },
+          {
+            "nom": "cheddar en tranches",
+            "quantite": "4"
+          },
+          {
+            "nom": "tomates",
+            "quantite": "2"
+          },
+          {
+            "nom": "salade verte (feuilles de laitue)",
+            "quantite": "1 petite"
+          },
+          {
+            "nom": "cornichons",
+            "quantite": "8"
+          },
+          {
+            "nom": "ketchup",
+            "quantite": "4 cuil. à soupe"
+          },
+          {
+            "nom": "moutarde",
+            "quantite": "2 cuil. à soupe"
+          },
+          {
+            "nom": "pommes de terre à chair ferme",
+            "quantite": "800 g"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "3 cuil. à soupe"
+          },
+          {
+            "nom": "paprika doux",
+            "quantite": "1 cuil. à café"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "selon goût"
+          }
+        ],
+        "etapes": [
+          "Préchauffer le four à 210°C. Couper les pommes de terre en bâtonnets, les enrober d'huile d'olive, de paprika, sel et poivre, et enfourner 25 minutes en retournant à mi-cuisson.",
+          "Assaisonner les steaks hachés de sel et poivre, les cuire à la poêle bien chaude 3 à 4 minutes par face, déposer le cheddar sur chaque steak en fin de cuisson.",
+          "Toaster légèrement les buns au four 2 minutes, les tartiner de ketchup et moutarde.",
+          "Monter les burgers avec laitue, steak au cheddar, tomates en rondelles et cornichons. Servir avec les frites."
+        ]
+      },
+      {
+        "jour": "Vendredi",
+        "moment": "midi",
+        "plat": "Tartines de rillettes de canard revisitées, betterave et herbes (repas simple)",
+        "description": "Des tartines croustillantes garnies de rillettes de canard accompagnées de betterave râpée fraîche et de ciboulette, pour un repas rapide et savoureux.",
+        "temps_minutes": 10,
+        "ingredients": [
+          {
+            "nom": "rillettes de canard (bocal)",
+            "quantite": "200 g"
+          },
+          {
+            "nom": "pain de campagne",
+            "quantite": "8 tranches"
+          },
+          {
+            "nom": "betteraves cuites",
+            "quantite": "2"
+          },
+          {
+            "nom": "ciboulette",
+            "quantite": "1/2 bouquet"
+          },
+          {
+            "nom": "mâche",
+            "quantite": "80 g"
+          },
+          {
+            "nom": "vinaigre de cidre",
+            "quantite": "1 cuil. à soupe"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "2 cuil. à soupe"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "selon goût"
+          }
+        ],
+        "etapes": [
+          "Toaster légèrement les tranches de pain de campagne.",
+          "Râper ou couper en dés les betteraves cuites, les assaisonner avec l'huile d'olive, le vinaigre de cidre, la ciboulette ciselée, sel et poivre.",
+          "Tartiner généreusement les tranches de rillettes de canard.",
+          "Servir les tartines avec la betterave assaisonnée et la mâche en accompagnement."
+        ]
+      },
+      {
+        "jour": "Vendredi",
+        "moment": "soir",
+        "plat": "Filets de rouget barbet poêlés au beurre citronné, tapenade et polenta crémeuse",
+        "description": "De beaux filets de rouget poêlés avec beurre citronné et tapenade d'olives noires, sur un lit de polenta crémeuse au parmesan.",
+        "temps_minutes": 30,
+        "ingredients": [
+          {
+            "nom": "filets de rouget barbet",
+            "quantite": "8 filets (environ 600 g)"
+          },
+          {
+            "nom": "beurre",
+            "quantite": "60 g"
+          },
+          {
+            "nom": "citron",
+            "quantite": "1"
+          },
+          {
+            "nom": "tapenade d'olives noires",
+            "quantite": "4 cuil. à soupe"
+          },
+          {
+            "nom": "polenta précuite",
+            "quantite": "200 g"
+          },
+          {
+            "nom": "parmesan râpé",
+            "quantite": "50 g"
+          },
+          {
+            "nom": "crème fraîche",
+            "quantite": "100 ml"
+          },
+          {
+            "nom": "bouillon de légumes",
+            "quantite": "800 ml"
+          },
+          {
+            "nom": "persil plat",
+            "quantite": "1/2 bouquet"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "2 cuil. à soupe"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "selon goût"
+          }
+        ],
+        "etapes": [
+          "Porter le bouillon à ébullition, verser la polenta en pluie en remuant constamment pendant 5 minutes, incorporer la crème et le parmesan, assaisonner.",
+          "Faire chauffer l'huile d'olive dans une poêle antiadhésive, poêler les filets de rouget côté peau 2 minutes puis les retourner 1 minute, réserver.",
+          "Dans la même poêle, faire fondre le beurre jusqu'à légère coloration, ajouter le jus de citron et le persil ciselé.",
+          "Dresser la polenta crémeuse, déposer les filets de rouget, napper de beurre citronné et ajouter une cuillère de tapenade sur chaque assiette."
+        ]
+      },
+      {
+        "jour": "Samedi",
+        "moment": "midi",
+        "plat": "Quiche lorraine maison et salade verte",
+        "description": "Une quiche lorraine classique à la pâte brisée maison, lardons fumés et crème, dorée au four, avec une salade fraîche.",
+        "temps_minutes": 40,
+        "ingredients": [
+          {
+            "nom": "pâte brisée (rouleau)",
+            "quantite": "1"
+          },
+          {
+            "nom": "lardons fumés",
+            "quantite": "200 g"
+          },
+          {
+            "nom": "œufs",
+            "quantite": "4"
+          },
+          {
+            "nom": "crème fraîche liquide entière",
+            "quantite": "250 ml"
+          },
+          {
+            "nom": "lait entier",
+            "quantite": "100 ml"
+          },
+          {
+            "nom": "gruyère râpé",
+            "quantite": "80 g"
+          },
+          {
+            "nom": "muscade",
+            "quantite": "1 pincée"
+          },
+          {
+            "nom": "salade verte (frisée ou laitue)",
+            "quantite": "1"
+          },
+          {
+            "nom": "vinaigrette",
+            "quantite": "3 cuil. à soupe"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "selon goût"
+          }
+        ],
+        "etapes": [
+          "Préchauffer le four à 190°C. Foncer un moule à tarte avec la pâte brisée, piquer le fond à la fourchette et précuire 10 minutes à blanc.",
+          "Faire revenir les lardons à sec dans une poêle, les égoutter et les répartir sur le fond de tarte précuit.",
+          "Battre les œufs avec la crème, le lait, le gruyère, la muscade, le sel et le poivre, et verser l'appareil sur les lardons.",
+          "Enfourner 25 minutes jusqu'à ce que la quiche soit bien dorée. Servir tiède avec la salade assaisonnée."
+        ]
+      },
+      {
+        "jour": "Samedi",
+        "moment": "soir",
+        "plat": "Côte de bœuf façon café de Paris, beurre maître d'hôtel, haricots verts sautés à l'ail",
+        "description": "Une belle côte de bœuf épaisse grillée à la poêle en fonte, nappée d'un beurre maître d'hôtel aux herbes, avec des haricots verts sautés à l'ail.",
+        "temps_minutes": 30,
+        "ingredients": [
+          {
+            "nom": "côte de bœuf",
+            "quantite": "1 pièce d'environ 1,2 kg"
+          },
+          {
+            "nom": "beurre doux",
+            "quantite": "80 g"
+          },
+          {
+            "nom": "persil plat frais",
+            "quantite": "1/2 bouquet"
+          },
+          {
+            "nom": "ciboulette",
+            "quantite": "1/2 bouquet"
+          },
+          {
+            "nom": "jus de citron",
+            "quantite": "1 cuil. à soupe"
+          },
+          {
+            "nom": "haricots verts frais",
+            "quantite": "600 g"
+          },
+          {
+            "nom": "ail",
+            "quantite": "3 gousses"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "2 cuil. à soupe"
+          },
+          {
+            "nom": "fleur de sel",
+            "quantite": "selon goût"
+          },
+          {
+            "nom": "poivre noir du moulin",
+            "quantite": "selon goût"
+          }
+        ],
+        "etapes": [
+          "Sortir la côte de bœuf 30 minutes avant la cuisson. Préparer le beurre maître d'hôtel en mélangeant le beurre mou avec les herbes ciselées, le jus de citron, sel et poivre, former un boudin dans du film alimentaire et réserver au frais.",
+          "Blanchir les haricots verts 5 minutes dans l'eau bouillante salée, les rafraîchir et les égoutter.",
+          "Saisir la côte de bœuf dans une poêle en fonte très chaude légèrement huilée, 4 à 5 minutes par face pour une cuisson rosée, laisser reposer 5 minutes sous aluminium.",
+          "Faire sauter les haricots verts à l'ail émincé dans l'huile d'olive pendant 3 minutes. Trancher la côte, déposer une rondelle de beurre maître d'hôtel sur chaque part et servir."
+        ]
+      },
+      {
+        "jour": "Dimanche",
+        "moment": "midi",
+        "plat": "Soupe de poisson maison, croutons à l'ail et rouille",
+        "description": "Une soupe de poisson maison parfumée au safran et aux herbes, servie avec des croutons grillés à l'ail et une rouille maison.",
+        "temps_minutes": 40,
+        "ingredients": [
+          {
+            "nom": "filets de poisson variés (lieu, merlan, grondin)",
+            "quantite": "600 g"
+          },
+          {
+            "nom": "tomates en boîte concassées",
+            "quantite": "1 boîte (400 g)"
+          },
+          {
+            "nom": "oignon",
+            "quantite": "1"
+          },
+          {
+            "nom": "ail",
+            "quantite": "5 gousses"
+          },
+          {
+            "nom": "safran",
+            "quantite": "1 sachet"
+          },
+          {
+            "nom": "thym",
+            "quantite": "2 branches"
+          },
+          {
+            "nom": "laurier",
+            "quantite": "2 feuilles"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "3 cuil. à soupe"
+          },
+          {
+            "nom": "concentré de tomates",
+            "quantite": "1 cuil. à soupe"
+          },
+          {
+            "nom": "baguette",
+            "quantite": "1"
+          },
+          {
+            "nom": "mayonnaise",
+            "quantite": "4 cuil. à soupe"
+          },
+          {
+            "nom": "paprika",
+            "quantite": "1 cuil. à café"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "selon goût"
+          }
+        ],
+        "etapes": [
+          "Faire revenir l'oignon et l'ail émincés dans l'huile d'olive, ajouter le concentré de tomates, les tomates concassées, le safran, le thym et le laurier.",
+          "Ajouter 1 litre d'eau, les morceaux de poisson, saler, poivrer et laisser mijoter 20 minutes.",
+          "Mixer finement la soupe, passer au tamis si désiré et rectifier l'assaisonnement.",
+          "Préparer la rouille en mélangeant la mayonnaise avec l'ail écrasé et le paprika. Couper la baguette en tranches, les griller et frotter à l'ail. Servir la soupe avec les croutons et la rouille."
+        ]
+      },
+      {
+        "jour": "Dimanche",
+        "moment": "soir",
+        "plat": "Rôti de poulet farci aux herbes fraîches, pommes de terre et carottes rôties au four",
+        "description": "Un beau poulet rôti farci de beurre aux herbes fraîches, entouré de pommes de terre et de carottes fondantes rôties au four pour un repas dominical généreux.",
+        "temps_minutes": 40,
+        "ingredients": [
+          {
+            "nom": "poulet entier",
+            "quantite": "1 pièce d'environ 1,8 kg"
+          },
+          {
+            "nom": "beurre doux",
+            "quantite": "60 g"
+          },
+          {
+            "nom": "persil plat frais",
+            "quantite": "1/2 bouquet"
+          },
+          {
+            "nom": "thym frais",
+            "quantite": "4 branches"
+          },
+          {
+            "nom": "ail",
+            "quantite": "5 gousses"
+          },
+          {
+            "nom": "pommes de terre",
+            "quantite": "700 g"
+          },
+          {
+            "nom": "carottes",
+            "quantite": "4"
+          },
+          {
+            "nom": "huile d'olive",
+            "quantite": "3 cuil. à soupe"
+          },
+          {
+            "nom": "citron",
+            "quantite": "1"
+          },
+          {
+            "nom": "sel, poivre",
+            "quantite": "selon goût"
+          }
+        ],
+        "etapes": [
+          "Préchauffer le four à 200°C. Préparer le beurre aux herbes en mélangeant beurre mou, persil ciselé, thym effeuillé, ail écrasé, sel et poivre, et en glisser sous la peau du poulet et l'intérieur.",
+          "Placer le poulet dans un grand plat, l'entourer de pommes de terre coupées en quartiers et de carottes en tronçons, arroser d'huile d'olive et du jus de citron, assaisonner.",
+          "Enfourner 1 heure à 200°C en arrosant le poulet de son jus toutes les 20 minutes.",
+          "Laisser reposer le poulet 10 minutes sous aluminium avant de le découper, et servir avec les légumes rôtis dorés."
+        ]
+      }
+    ],
+    "liste_courses": [
+      {
+        "rayon": "Viandes & poissons",
+        "items": [
+          {
+            "nom": "Pavés de saumon",
+            "quantite": "600 g"
+          },
+          {
+            "nom": "Cuisses de poulet",
+            "quantite": "4"
+          },
+          {
+            "nom": "Poulet entier",
+            "quantite": "1 pièce d'environ 1,8 kg"
+          },
+          {
+            "nom": "Côtelettes d'agneau",
+            "quantite": "8"
+          },
+          {
+            "nom": "Côte de bœuf",
+            "quantite": "1 pièce d'environ 1,2 kg"
+          },
+          {
+            "nom": "Steaks hachés bœuf (15% MG)",
+            "quantite": "4 (150 g pièce)"
+          },
+          {
+            "nom": "Lardons fumés",
+            "quantite": "200 g"
+          },
+          {
+            "nom": "Jambon de Paris",
+            "quantite": "12 tranches"
+          },
+          {
+            "nom": "Saumon fumé",
+            "quantite": "150 g"
+          },
+          {
+            "nom": "Dos de cabillaud",
+            "quantite": "4 (environ 150 g pièce)"
+          },
+          {
+            "nom": "Filets de rouget barbet",
+            "quantite": "8 filets (environ 600 g)"
+          },
+          {
+            "nom": "Filets de poisson variés (lieu, merlan, grondin)",
+            "quantite": "600 g"
+          },
+          {
+            "nom": "Rillettes de canard (bocal)",
+            "quantite": "200 g"
+          }
+        ]
+      },
+      {
+        "rayon": "Fruits & légumes",
+        "items": [
+          {
+            "nom": "Pommes de terre",
+            "quantite": "2,9 kg (800 g nouvelles + 800 g frites + 600 g gratin carottes + 700 g rôti dimanche)"
+          },
+          {
+            "nom": "Carottes",
+            "quantite": "10 (3 gratin + 4 velouté + 3 rôti dimanche)"
+          },
+          {
+            "nom": "Tomates",
+            "quantite": "8"
+          },
+          {
+            "nom": "Tomates cerises",
+            "quantite": "250 g"
+          },
+          {
+            "nom": "Salade verte / mesclun",
+            "quantite": "3 variétés (1 sachet mesclun 80 g, 1 laitue, 1 frisée ou laitue)"
+          },
+          {
+            "nom": "Mâche",
+            "quantite": "80 g"
+          },
+          {
+            "nom": "Oignons",
+            "quantite": "5"
+          },
+          {
+            "nom": "Échalotes",
+            "quantite": "2"
+          },
+          {
+            "nom": "Ail (têtes)",
+            "quantite": "3 têtes"
+          },
+          {
+            "nom": "Gingembre frais",
+            "quantite": "1 morceau d'environ 4 cm"
+          },
+          {
+            "nom": "Citrons",
+            "quantite": "4"
+          },
+          {
+            "nom": "Haricots verts frais",
+            "quantite": "600 g"
+          },
+          {
+            "nom": "Betteraves cuites",
+            "quantite": "2"
+          },
+          {
+            "nom": "Persil plat frais",
+            "quantite": "3 bouquets"
+          },
+          {
+            "nom": "Ciboulette",
+            "quantite": "2 bouquets"
+          },
+          {
+            "nom": "Thym frais",
+            "quantite": "1 bouquet"
+          },
+          {
+            "nom": "Romarin frais",
+            "quantite": "3 branches"
+          }
+        ]
+      },
+      {
+        "rayon": "Épicerie",
+        "items": [
+          {
+            "nom": "Lentilles vertes du Puy",
+            "quantite": "300 g"
+          },
+          {
+            "nom": "Riz basmati",
+            "quantite": "600 g"
+          },
+          {
+            "nom": "Polenta précuite",
+            "quantite": "200 g"
+          },
+          {
+            "nom": "Tomates concassées en boîte",
+            "quantite": "3 boîtes (400 g)"
+          },
+          {
+            "nom": "Concentré de tomates",
+            "quantite": "1 petit tube"
+          },
+          {
+            "nom": "Lait de coco",
+            "quantite": "400 ml (1 boîte)"
+          },
+          {
+            "nom": "Bouillon de légumes (cubes ou liquide)",
+            "quantite": "1,8 litre"
+          },
+          {
+            "nom": "Olives noires dénoyautées",
+            "quantite": "80 g"
+          },
+          {
+            "nom": "Tapenade d'olives noires",
+            "quantite": "1 petit pot (4 cuil. à soupe)"
+          },
+          {
+            "nom": "Moutarde de Dijon",
+            "quantite": "1 pot (environ 6 cuil. à soupe)"
+          },
+          {
+            "nom": "Moutarde à l'ancienne",
+            "quantite": "1 pot (2 cuil. à soupe)"
+          },
+          {
+            "nom": "Vinaigre de vin rouge",
+            "quantite": "1 bouteille"
+          },
+          {
+            "nom": "Vinaigre balsamique",
+            "quantite": "1 bouteille"
+          },
+          {
+            "nom": "Vinaigre de cidre",
+            "quantite": "1 bouteille"
+          },
+          {
+            "nom": "Huile d'olive",
+            "quantite": "1 bouteille (500 ml minimum)"
+          },
+          {
+            "nom": "Ketchup",
+            "quantite": "1 flacon (4 cuil. à soupe)"
+          },
+          {
+            "nom": "Cornichons (bocal)",
+            "quantite": "1"
+          },
+          {
+            "nom": "Paprika doux",
+            "quantite": "1 flacon"
+          },
+          {
+            "nom": "Herbes de Provence",
+            "quantite": "1 flacon"
+          },
+          {
+            "nom": "Safran",
+            "quantite": "2 sachets"
+          },
+          {
+            "nom": "Muscade en poudre",
+            "quantite": "1 flacon"
+          },
+          {
+            "nom": "Sucre",
+            "quantite": "1 cuil. à café"
+          },
+          {
+            "nom": "Fleur de sel",
+            "quantite": "1 boîte"
+          },
+          {
+            "nom": "Poivre noir du moulin",
+            "quantite": "selon goût"
+          },
+          {
+            "nom": "Papier sulfurisé et film alimentaire",
+            "quantite": "1 rouleau chacun"
+          },
+          {
+            "nom": "Buns à burger",
+            "quantite": "4"
+          },
+          {
+            "nom": "Pain de campagne",
+            "quantite": "1 miche (ou équivalent 20 tranches)"
+          },
+          {
+            "nom": "Baguette",
+            "quantite": "1"
+          },
+          {
+            "nom": "Vinaigrette toute prête (ou composants)",
+            "quantite": "1 flacon ou ingrédients"
+          },
+          {
+            "nom": "Mayonnaise",
+            "quantite": "4 cuil. à soupe"
+          }
+        ]
+      },
+      {
+        "rayon": "Produits laitiers & œufs",
+        "items": [
+          {
+            "nom": "Œufs",
+            "quantite": "14"
+          },
+          {
+            "nom": "Beurre doux",
+            "quantite": "250 g"
+          },
+          {
+            "nom": "Crème fraîche épaisse",
+            "quantite": "300 ml"
+          },
+          {
+            "nom": "Crème fraîche liquide entière",
+            "quantite": "350 ml"
+          },
+          {
+            "nom": "Lait entier",
+            "quantite": "100 ml"
+          },
+          {
+            "nom": "Gruyère râpé",
+            "quantite": "160 g"
+          },
+          {
+            "nom": "Parmesan râpé",
+            "quantite": "50 g"
+          },
+          {
+            "nom": "Fromage à raclette ou emmental (tranches)",
+            "quantite": "150 g"
+          },
+          {
+            "nom": "Cheddar en tranches",
+            "quantite": "4 tranches"
+          }
+        ]
+      },
+      {
+        "rayon": "Épicerie sèche / Pâtisserie",
+        "items": [
+          {
+            "nom": "Pâte brisée (rouleau)",
+            "quantite": "1"
+          },
+          {
+            "nom": "Farine (si beurre maître d'hôtel fait maison)",
+            "quantite": "non nécessaire"
+          },
+          {
+            "nom": "Laurier (feuilles séchées)",
+            "quantite": "1 paquet"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "semaine_du": "2026-11-29",
     "menus": [
       {
@@ -12484,1099 +13578,6 @@
           {
             "nom": "sel et poivre",
             "quantite": "à goût"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "semaine_du": "2026-09-13",
-    "menus": [
-      {
-        "jour": "Lundi",
-        "moment": "midi",
-        "plat": "Salade de lentilles au saumon fumé et œufs durs",
-        "description": "Une salade complète et nourrissante associant des lentilles vertes, du saumon fumé et des œufs durs avec une vinaigrette moutardée.",
-        "temps_minutes": 25,
-        "ingredients": [
-          {
-            "nom": "lentilles vertes cuites (en boîte)",
-            "quantite": "2 boîtes (2x400g)"
-          },
-          {
-            "nom": "saumon fumé",
-            "quantite": "200g"
-          },
-          {
-            "nom": "œufs",
-            "quantite": "4"
-          },
-          {
-            "nom": "échalotes",
-            "quantite": "2"
-          },
-          {
-            "nom": "persil frais",
-            "quantite": "1 bouquet"
-          },
-          {
-            "nom": "moutarde de Dijon",
-            "quantite": "1 cuillère à soupe"
-          },
-          {
-            "nom": "vinaigre de vin rouge",
-            "quantite": "2 cuillères à soupe"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "4 cuillères à soupe"
-          },
-          {
-            "nom": "sel, poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Faire cuire les œufs durs 10 minutes dans l'eau bouillante, les écaler et les couper en quartiers.",
-          "Rincer et égoutter les lentilles, émincer les échalotes et ciseler le persil.",
-          "Préparer la vinaigrette en mélangeant moutarde, vinaigre, huile d'olive, sel et poivre.",
-          "Mélanger les lentilles, les échalotes, le persil, arroser de vinaigrette, ajouter le saumon fumé en lanières et les œufs durs par-dessus."
-        ]
-      },
-      {
-        "jour": "Lundi",
-        "moment": "soir",
-        "plat": "Poulet Marengo aux champignons et tomates, pâtes fraîches",
-        "description": "Un mijoté de poulet savoureux aux champignons, tomates et olives, servi avec des pâtes fraîches.",
-        "temps_minutes": 40,
-        "ingredients": [
-          {
-            "nom": "hauts de cuisse de poulet sans peau",
-            "quantite": "8 pièces (environ 1kg)"
-          },
-          {
-            "nom": "champignons de Paris",
-            "quantite": "300g"
-          },
-          {
-            "nom": "tomates concassées en boîte",
-            "quantite": "1 boîte (400g)"
-          },
-          {
-            "nom": "olives noires dénoyautées",
-            "quantite": "80g"
-          },
-          {
-            "nom": "oignon",
-            "quantite": "1"
-          },
-          {
-            "nom": "ail",
-            "quantite": "3 gousses"
-          },
-          {
-            "nom": "vin blanc sec",
-            "quantite": "15cl"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "3 cuillères à soupe"
-          },
-          {
-            "nom": "thym",
-            "quantite": "2 branches"
-          },
-          {
-            "nom": "laurier",
-            "quantite": "1 feuille"
-          },
-          {
-            "nom": "pâtes fraîches",
-            "quantite": "400g"
-          },
-          {
-            "nom": "sel, poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Faire dorer les hauts de cuisse dans l'huile d'olive sur feu vif, puis les réserver.",
-          "Dans la même cocotte, faire revenir l'oignon émincé et l'ail haché, ajouter les champignons en lamelles et faire sauter 3 minutes.",
-          "Déglacer au vin blanc, ajouter les tomates concassées, les olives, le thym et le laurier, remettre le poulet, couvrir et mijoter 25 minutes.",
-          "Cuire les pâtes fraîches selon les instructions, servir le poulet Marengo sur les pâtes."
-        ]
-      },
-      {
-        "jour": "Mardi",
-        "moment": "midi",
-        "plat": "Toast au chèvre chaud, jambon cru et salade de mâche",
-        "description": "Des toasts dorés garnis de chèvre fondu et de jambon cru, accompagnés d'une salade de mâche au miel.",
-        "temps_minutes": 20,
-        "ingredients": [
-          {
-            "nom": "pain de campagne",
-            "quantite": "8 tranches"
-          },
-          {
-            "nom": "bûche de chèvre",
-            "quantite": "200g"
-          },
-          {
-            "nom": "jambon cru (type Bayonne)",
-            "quantite": "8 tranches"
-          },
-          {
-            "nom": "mâche",
-            "quantite": "150g"
-          },
-          {
-            "nom": "tomates cerises",
-            "quantite": "200g"
-          },
-          {
-            "nom": "miel liquide",
-            "quantite": "2 cuillères à café"
-          },
-          {
-            "nom": "vinaigre balsamique",
-            "quantite": "1 cuillère à soupe"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "3 cuillères à soupe"
-          },
-          {
-            "nom": "sel, poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Préchauffer le four en position grill, déposer les tranches de pain sur une plaque.",
-          "Disposer une rondelle de chèvre sur chaque tranche et passer au grill 5 minutes jusqu'à ce que le fromage soit doré.",
-          "Préparer la vinaigrette avec le miel, le vinaigre balsamique, l'huile d'olive, sel et poivre, puis mélanger avec la mâche et les tomates cerises.",
-          "Poser une tranche de jambon cru sur chaque toast et servir aussitôt avec la salade."
-        ]
-      },
-      {
-        "jour": "Mardi",
-        "moment": "soir",
-        "plat": "Dos de lieu noir rôti au beurre citronné, purée de patates douces et haricots verts",
-        "description": "Un filet de lieu noir doré au beurre avec zeste de citron, servi avec une purée de patates douces onctueuse et des haricots verts.",
-        "temps_minutes": 35,
-        "ingredients": [
-          {
-            "nom": "dos de lieu noir",
-            "quantite": "4 pavés (environ 600g)"
-          },
-          {
-            "nom": "beurre",
-            "quantite": "60g"
-          },
-          {
-            "nom": "citron",
-            "quantite": "2"
-          },
-          {
-            "nom": "patates douces",
-            "quantite": "800g"
-          },
-          {
-            "nom": "haricots verts frais ou surgelés",
-            "quantite": "400g"
-          },
-          {
-            "nom": "crème fraîche épaisse",
-            "quantite": "2 cuillères à soupe"
-          },
-          {
-            "nom": "ail",
-            "quantite": "1 gousse"
-          },
-          {
-            "nom": "thym frais",
-            "quantite": "quelques branches"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "2 cuillères à soupe"
-          },
-          {
-            "nom": "sel, poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Éplucher et couper les patates douces en morceaux, les cuire 20 minutes à l'eau bouillante salée puis les écraser avec le beurre (20g) et la crème.",
-          "Cuire les haricots verts à l'eau bouillante salée 8 minutes, égoutter et assaisonner.",
-          "Faire chauffer l'huile dans une poêle, cuire les dos de lieu noir 3-4 minutes de chaque côté, ajouter le reste du beurre, l'ail écrasé, le thym et le jus de citron en fin de cuisson.",
-          "Dresser la purée de patates douces, poser le poisson par-dessus et disposer les haricots verts sur le côté, napper du beurre citronné de la poêle."
-        ]
-      },
-      {
-        "jour": "Mercredi",
-        "moment": "midi",
-        "plat": "Soupe de pois cassés au lard fumé",
-        "description": "Une soupe épaisse et réconfortante à base de pois cassés mijotés avec des lardons fumés et des carottes.",
-        "temps_minutes": 40,
-        "ingredients": [
-          {
-            "nom": "pois cassés",
-            "quantite": "300g"
-          },
-          {
-            "nom": "lardons fumés",
-            "quantite": "150g"
-          },
-          {
-            "nom": "carottes",
-            "quantite": "2"
-          },
-          {
-            "nom": "oignon",
-            "quantite": "1"
-          },
-          {
-            "nom": "ail",
-            "quantite": "2 gousses"
-          },
-          {
-            "nom": "bouillon de volaille",
-            "quantite": "1,2 litre"
-          },
-          {
-            "nom": "thym",
-            "quantite": "2 branches"
-          },
-          {
-            "nom": "laurier",
-            "quantite": "1 feuille"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "2 cuillères à soupe"
-          },
-          {
-            "nom": "sel, poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Rincer les pois cassés, faire revenir les lardons dans l'huile d'olive, ajouter l'oignon et l'ail émincés.",
-          "Ajouter les carottes coupées en rondelles, les pois cassés, le bouillon, le thym et le laurier.",
-          "Laisser mijoter à feu moyen 30 minutes jusqu'à ce que les pois soient fondants, mixer partiellement pour obtenir une soupe épaisse mais avec des morceaux.",
-          "Rectifier l'assaisonnement et servir bien chaud avec du pain de campagne."
-        ]
-      },
-      {
-        "jour": "Mercredi",
-        "moment": "soir",
-        "plat": "Entrecôte de bœuf grillée, sauce béarnaise légère et frites au four",
-        "description": "Une belle entrecôte grillée à point, accompagnée d'une sauce béarnaise simplifiée et de frites maison au four.",
-        "temps_minutes": 40,
-        "ingredients": [
-          {
-            "nom": "entrecôtes de bœuf",
-            "quantite": "4 pièces (environ 200g chacune)"
-          },
-          {
-            "nom": "pommes de terre à chair ferme",
-            "quantite": "800g"
-          },
-          {
-            "nom": "beurre",
-            "quantite": "100g"
-          },
-          {
-            "nom": "jaunes d'œufs",
-            "quantite": "3"
-          },
-          {
-            "nom": "estragon frais",
-            "quantite": "1 bouquet"
-          },
-          {
-            "nom": "échalotes",
-            "quantite": "3"
-          },
-          {
-            "nom": "vinaigre de vin blanc",
-            "quantite": "3 cuillères à soupe"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "3 cuillères à soupe"
-          },
-          {
-            "nom": "fleur de sel",
-            "quantite": "selon goût"
-          },
-          {
-            "nom": "poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Préchauffer le four à 200°C, couper les pommes de terre en frites, les enrober d'huile d'olive et les enfourner 30-35 minutes en les retournant à mi-cuisson.",
-          "Préparer la béarnaise : réduire le vinaigre avec les échalotes ciselées, laisser tiédir, incorporer les jaunes d'œufs en fouettant au bain-marie, puis ajouter le beurre fondu en filet et l'estragon haché.",
-          "Sortir les entrecôtes du réfrigérateur 15 minutes avant, les cuire dans une poêle très chaude avec un filet d'huile, 2-3 minutes par face selon la cuisson désirée.",
-          "Laisser reposer la viande 3 minutes, assaisonner de fleur de sel et servir avec les frites et la sauce béarnaise."
-        ]
-      },
-      {
-        "jour": "Jeudi",
-        "moment": "midi",
-        "plat": "Wraps au thon, avocat et crudités maison",
-        "description": "Des tortillas garnies de thon en boîte assaisonné, d'avocat écrasé et de crudités croquantes pour un repas rapide et frais.",
-        "temps_minutes": 15,
-        "ingredients": [
-          {
-            "nom": "tortillas de blé (grandes)",
-            "quantite": "4"
-          },
-          {
-            "nom": "thon en boîte au naturel",
-            "quantite": "2 boîtes (2x160g)"
-          },
-          {
-            "nom": "avocats",
-            "quantite": "2"
-          },
-          {
-            "nom": "tomates",
-            "quantite": "2"
-          },
-          {
-            "nom": "salade iceberg",
-            "quantite": "1/2 tête"
-          },
-          {
-            "nom": "maïs en boîte",
-            "quantite": "1 petite boîte (200g)"
-          },
-          {
-            "nom": "jus de citron",
-            "quantite": "1 citron"
-          },
-          {
-            "nom": "mayonnaise légère",
-            "quantite": "4 cuillères à soupe"
-          },
-          {
-            "nom": "sel, poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Égoutter le thon et le mélanger avec la mayonnaise, le maïs, sel et poivre.",
-          "Écraser les avocats à la fourchette avec le jus de citron, sel et poivre pour faire un guacamole express.",
-          "Émincer finement la salade iceberg et couper les tomates en dés.",
-          "Étaler le guacamole sur chaque tortilla, ajouter la préparation au thon, les tomates et la salade, puis rouler fermement et couper en biais."
-        ]
-      },
-      {
-        "jour": "Jeudi",
-        "moment": "soir",
-        "plat": "Cuisses de canard confites réchauffées au four, lentilles vertes à la dijonaise",
-        "description": "Des cuisses de canard confites dorées au four, servies sur un lit de lentilles vertes mijotées à la moutarde.",
-        "temps_minutes": 35,
-        "ingredients": [
-          {
-            "nom": "cuisses de canard confites (en conserve ou sous vide)",
-            "quantite": "4"
-          },
-          {
-            "nom": "lentilles vertes du Puy",
-            "quantite": "300g"
-          },
-          {
-            "nom": "carottes",
-            "quantite": "2"
-          },
-          {
-            "nom": "oignon",
-            "quantite": "1"
-          },
-          {
-            "nom": "ail",
-            "quantite": "2 gousses"
-          },
-          {
-            "nom": "bouillon de volaille",
-            "quantite": "80cl"
-          },
-          {
-            "nom": "moutarde à l'ancienne",
-            "quantite": "2 cuillères à soupe"
-          },
-          {
-            "nom": "thym",
-            "quantite": "2 branches"
-          },
-          {
-            "nom": "laurier",
-            "quantite": "1 feuille"
-          },
-          {
-            "nom": "persil frais",
-            "quantite": "quelques tiges"
-          },
-          {
-            "nom": "sel, poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Faire cuire les lentilles avec l'oignon émincé, l'ail, les carottes en rondelles, le thym, le laurier dans le bouillon environ 25 minutes.",
-          "Préchauffer le four à 200°C, déposer les cuisses de canard sur une plaque et enfourner 20 minutes jusqu'à ce que la peau soit croustillante.",
-          "En fin de cuisson des lentilles, incorporer la moutarde à l'ancienne et le persil haché, ajuster l'assaisonnement.",
-          "Servir les cuisses de canard posées sur le lit de lentilles moutardées."
-        ]
-      },
-      {
-        "jour": "Vendredi",
-        "moment": "midi",
-        "plat": "Salade César au poulet grillé",
-        "description": "Une salade César classique avec des lamelles de poulet grillé, de la laitue romaine, des croûtons maison et une sauce crémeuse au parmesan.",
-        "temps_minutes": 25,
-        "ingredients": [
-          {
-            "nom": "filets de poulet",
-            "quantite": "2 (environ 400g)"
-          },
-          {
-            "nom": "salade romaine",
-            "quantite": "1 grande"
-          },
-          {
-            "nom": "parmesan râpé",
-            "quantite": "60g"
-          },
-          {
-            "nom": "pain de mie ou baguette rassis",
-            "quantite": "4 tranches"
-          },
-          {
-            "nom": "yaourt nature",
-            "quantite": "2"
-          },
-          {
-            "nom": "moutarde de Dijon",
-            "quantite": "1 cuillère à café"
-          },
-          {
-            "nom": "ail",
-            "quantite": "1 gousse"
-          },
-          {
-            "nom": "jus de citron",
-            "quantite": "1 citron"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "4 cuillères à soupe"
-          },
-          {
-            "nom": "sel, poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Couper le pain en cubes, les faire dorer à la poêle avec un filet d'huile d'olive pour obtenir des croûtons.",
-          "Faire griller les filets de poulet dans une poêle chaude huilée 5-6 minutes de chaque côté, les couper en lamelles.",
-          "Préparer la sauce César en mélangeant yaourt, moutarde, ail râpé, jus de citron, la moitié du parmesan, sel et poivre.",
-          "Disposer la romaine en feuilles dans un saladier, ajouter les lamelles de poulet, les croûtons, le reste du parmesan et napper de sauce César."
-        ]
-      },
-      {
-        "jour": "Vendredi",
-        "moment": "soir",
-        "plat": "Filets de dorade en croûte de tomates séchées, gratin de pommes de terre à la crème",
-        "description": "Des filets de dorade recouverts d'une chapelure aux tomates séchées, accompagnés d'un gratin de pommes de terre crémeux.",
-        "temps_minutes": 40,
-        "ingredients": [
-          {
-            "nom": "filets de dorade",
-            "quantite": "4 (environ 600g)"
-          },
-          {
-            "nom": "tomates séchées à l'huile",
-            "quantite": "80g"
-          },
-          {
-            "nom": "chapelure",
-            "quantite": "40g"
-          },
-          {
-            "nom": "parmesan râpé",
-            "quantite": "30g"
-          },
-          {
-            "nom": "pommes de terre",
-            "quantite": "800g"
-          },
-          {
-            "nom": "crème liquide entière",
-            "quantite": "30cl"
-          },
-          {
-            "nom": "ail",
-            "quantite": "2 gousses"
-          },
-          {
-            "nom": "gruyère râpé",
-            "quantite": "80g"
-          },
-          {
-            "nom": "beurre",
-            "quantite": "20g"
-          },
-          {
-            "nom": "persil frais",
-            "quantite": "quelques tiges"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "2 cuillères à soupe"
-          },
-          {
-            "nom": "sel, poivre, noix de muscade",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Préchauffer le four à 180°C. Éplucher et trancher les pommes de terre finement, les disposer dans un plat beurré, verser la crème mélangée à l'ail râpé et à la muscade, parsemer de gruyère et enfourner 30-35 minutes.",
-          "Mixer les tomates séchées avec la chapelure, le parmesan et le persil pour obtenir une pâte.",
-          "Déposer les filets de dorade dans un plat huilé, étaler la croûte de tomates séchées dessus et enfourner les 10 dernières minutes du gratin.",
-          "Servir le poisson avec le gratin de pommes de terre bien doré."
-        ]
-      },
-      {
-        "jour": "Samedi",
-        "moment": "midi",
-        "plat": "Galettes de sarrasin au jambon, œuf et fromage (repas rapide)",
-        "description": "Des galettes bretonnes garnies du classique jambon-œuf-fromage, idéales pour un déjeuner simple et convivial.",
-        "temps_minutes": 20,
-        "ingredients": [
-          {
-            "nom": "galettes de sarrasin prêtes à l'emploi",
-            "quantite": "8"
-          },
-          {
-            "nom": "jambon blanc",
-            "quantite": "4 tranches"
-          },
-          {
-            "nom": "œufs",
-            "quantite": "4"
-          },
-          {
-            "nom": "gruyère ou emmental râpé",
-            "quantite": "120g"
-          },
-          {
-            "nom": "beurre",
-            "quantite": "30g"
-          },
-          {
-            "nom": "sel, poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Faire chauffer une poêle ou crêpière à feu moyen et la beurrer légèrement.",
-          "Déposer une galette, casser un œuf au centre, laisser cuire l'œuf quelques instants puis ajouter une tranche de jambon pliée et du fromage râpé.",
-          "Replier les bords de la galette en carré sur la garniture, cuire encore 1-2 minutes jusqu'à ce que le fromage soit fondu.",
-          "Répéter l'opération pour les 4 galettes et servir immédiatement."
-        ]
-      },
-      {
-        "jour": "Samedi",
-        "moment": "soir",
-        "plat": "Côtes de veau rôties au romarin, tian de légumes et polenta crémeuse",
-        "description": "Des côtes de veau dorées et parfumées au romarin, accompagnées d'un tian de légumes coloré et d'une polenta onctueuse.",
-        "temps_minutes": 40,
-        "ingredients": [
-          {
-            "nom": "côtes de veau",
-            "quantite": "4"
-          },
-          {
-            "nom": "courgettes",
-            "quantite": "2"
-          },
-          {
-            "nom": "tomates",
-            "quantite": "3"
-          },
-          {
-            "nom": "oignons",
-            "quantite": "2"
-          },
-          {
-            "nom": "polenta",
-            "quantite": "200g"
-          },
-          {
-            "nom": "bouillon de légumes",
-            "quantite": "80cl"
-          },
-          {
-            "nom": "parmesan râpé",
-            "quantite": "50g"
-          },
-          {
-            "nom": "beurre",
-            "quantite": "40g"
-          },
-          {
-            "nom": "romarin frais",
-            "quantite": "3 branches"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "5 cuillères à soupe"
-          },
-          {
-            "nom": "ail",
-            "quantite": "3 gousses"
-          },
-          {
-            "nom": "sel, poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Préchauffer le four à 180°C. Trancher finement courgettes, tomates et oignons, les disposer en lamelles alternées dans un plat, arroser d'huile d'olive, parsemer d'ail et de romarin, enfourner 25 minutes.",
-          "Saisir les côtes de veau dans une poêle huilée très chaude 3 minutes de chaque côté, puis finir la cuisson 10 minutes au four avec les brins de romarin.",
-          "Porter le bouillon à ébullition, verser la polenta en pluie en remuant constamment 5 minutes, incorporer le beurre et le parmesan, assaisonner.",
-          "Laisser reposer la viande 5 minutes avant de servir avec le tian et la polenta crémeuse."
-        ]
-      },
-      {
-        "jour": "Dimanche",
-        "moment": "midi",
-        "plat": "Moules marinières et frites au four",
-        "description": "De généreuses moules cuites dans un bouillon de vin blanc, accompagnées de frites dorées au four pour un déjeuner du dimanche convivial.",
-        "temps_minutes": 30,
-        "ingredients": [
-          {
-            "nom": "moules de bouchot",
-            "quantite": "2kg"
-          },
-          {
-            "nom": "vin blanc sec",
-            "quantite": "20cl"
-          },
-          {
-            "nom": "échalotes",
-            "quantite": "4"
-          },
-          {
-            "nom": "ail",
-            "quantite": "3 gousses"
-          },
-          {
-            "nom": "beurre",
-            "quantite": "50g"
-          },
-          {
-            "nom": "persil frais",
-            "quantite": "1 bouquet"
-          },
-          {
-            "nom": "crème fraîche épaisse",
-            "quantite": "2 cuillères à soupe"
-          },
-          {
-            "nom": "pommes de terre à chair ferme",
-            "quantite": "800g"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "3 cuillères à soupe"
-          },
-          {
-            "nom": "sel, poivre",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Préchauffer le four à 200°C, couper les pommes de terre en frites, enrober d'huile d'olive, saler et enfourner 30-35 minutes en retournant à mi-cuisson.",
-          "Nettoyer et gratter les moules, émincer les échalotes et l'ail, faire fondre le beurre dans une grande cocotte.",
-          "Faire revenir les échalotes et l'ail, déglacer au vin blanc, ajouter les moules, couvrir et cuire à feu vif 5-6 minutes en remuant jusqu'à ce qu'elles soient toutes ouvertes.",
-          "Ajouter la crème fraîche et le persil haché, remuer et servir immédiatement avec les frites."
-        ]
-      },
-      {
-        "jour": "Dimanche",
-        "moment": "soir",
-        "plat": "Rôti de bœuf sauce aux champignons, gratin de pommes de terre dauphinois allégé",
-        "description": "Un rôti de bœuf tendre et juteux nappé d'une sauce aux champignons, accompagné d'un gratin de pommes de terre fondant.",
-        "temps_minutes": 40,
-        "ingredients": [
-          {
-            "nom": "rôti de bœuf",
-            "quantite": "1kg"
-          },
-          {
-            "nom": "champignons de Paris",
-            "quantite": "300g"
-          },
-          {
-            "nom": "pommes de terre",
-            "quantite": "800g"
-          },
-          {
-            "nom": "crème liquide entière",
-            "quantite": "25cl"
-          },
-          {
-            "nom": "gruyère râpé",
-            "quantite": "80g"
-          },
-          {
-            "nom": "ail",
-            "quantite": "3 gousses"
-          },
-          {
-            "nom": "oignon",
-            "quantite": "1"
-          },
-          {
-            "nom": "bouillon de bœuf",
-            "quantite": "20cl"
-          },
-          {
-            "nom": "beurre",
-            "quantite": "40g"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "2 cuillères à soupe"
-          },
-          {
-            "nom": "thym",
-            "quantite": "2 branches"
-          },
-          {
-            "nom": "sel, poivre, noix de muscade",
-            "quantite": "selon goût"
-          }
-        ],
-        "etapes": [
-          "Préchauffer le four à 210°C. Trancher les pommes de terre, les disposer dans un plat beurré avec l'ail râpé, la crème, muscade, sel, poivre et gruyère, enfourner 35 minutes.",
-          "Saisir le rôti dans une cocotte avec huile et beurre sur toutes ses faces, puis enfourner à 210°C pendant 20 minutes pour une cuisson rosée (adapter selon le goût).",
-          "Pendant ce temps, faire revenir l'oignon et les champignons en lamelles dans le beurre, déglacer avec le bouillon de bœuf, laisser réduire 5 minutes et ajouter la crème.",
-          "Laisser reposer le rôti 10 minutes sous aluminium avant de le trancher, servir avec la sauce aux champignons et le gratin."
-        ]
-      }
-    ],
-    "liste_courses": [
-      {
-        "rayon": "Viandes & poissons",
-        "items": [
-          {
-            "nom": "hauts de cuisse de poulet sans peau",
-            "quantite": "1kg"
-          },
-          {
-            "nom": "filets de poulet",
-            "quantite": "400g"
-          },
-          {
-            "nom": "saumon fumé",
-            "quantite": "200g"
-          },
-          {
-            "nom": "dos de lieu noir",
-            "quantite": "600g"
-          },
-          {
-            "nom": "filets de dorade",
-            "quantite": "600g"
-          },
-          {
-            "nom": "thon en boîte au naturel",
-            "quantite": "2 boîtes (2x160g)"
-          },
-          {
-            "nom": "cuisses de canard confites (sous vide ou en conserve)",
-            "quantite": "4"
-          },
-          {
-            "nom": "entrecôtes de bœuf",
-            "quantite": "4 pièces (environ 800g)"
-          },
-          {
-            "nom": "côtes de veau",
-            "quantite": "4"
-          },
-          {
-            "nom": "rôti de bœuf",
-            "quantite": "1kg"
-          },
-          {
-            "nom": "jambon blanc",
-            "quantite": "4 tranches"
-          },
-          {
-            "nom": "jambon cru type Bayonne",
-            "quantite": "8 tranches"
-          },
-          {
-            "nom": "lardons fumés",
-            "quantite": "150g"
-          },
-          {
-            "nom": "moules de bouchot",
-            "quantite": "2kg"
-          }
-        ]
-      },
-      {
-        "rayon": "Fruits & légumes",
-        "items": [
-          {
-            "nom": "carottes",
-            "quantite": "6"
-          },
-          {
-            "nom": "courgettes",
-            "quantite": "2"
-          },
-          {
-            "nom": "tomates",
-            "quantite": "6"
-          },
-          {
-            "nom": "tomates cerises",
-            "quantite": "400g"
-          },
-          {
-            "nom": "salade romaine",
-            "quantite": "1"
-          },
-          {
-            "nom": "salade iceberg",
-            "quantite": "1/2 tête"
-          },
-          {
-            "nom": "mâche",
-            "quantite": "150g"
-          },
-          {
-            "nom": "champignons de Paris",
-            "quantite": "600g"
-          },
-          {
-            "nom": "avocats",
-            "quantite": "2"
-          },
-          {
-            "nom": "patates douces",
-            "quantite": "800g"
-          },
-          {
-            "nom": "pommes de terre (chair ferme)",
-            "quantite": "3,2kg"
-          },
-          {
-            "nom": "haricots verts frais ou surgelés",
-            "quantite": "400g"
-          },
-          {
-            "nom": "oignons",
-            "quantite": "6"
-          },
-          {
-            "nom": "échalotes",
-            "quantite": "9"
-          },
-          {
-            "nom": "ail (têtes)",
-            "quantite": "3"
-          },
-          {
-            "nom": "citrons",
-            "quantite": "5"
-          },
-          {
-            "nom": "persil frais",
-            "quantite": "3 bouquets"
-          },
-          {
-            "nom": "thym frais",
-            "quantite": "1 bouquet"
-          },
-          {
-            "nom": "romarin frais",
-            "quantite": "1 bouquet"
-          },
-          {
-            "nom": "estragon frais",
-            "quantite": "1 bouquet"
-          },
-          {
-            "nom": "laurier",
-            "quantite": "1 paquet"
-          }
-        ]
-      },
-      {
-        "rayon": "Produits laitiers & œufs",
-        "items": [
-          {
-            "nom": "beurre",
-            "quantite": "360g"
-          },
-          {
-            "nom": "crème liquide entière",
-            "quantite": "55cl"
-          },
-          {
-            "nom": "crème fraîche épaisse",
-            "quantite": "4 cuillères à soupe"
-          },
-          {
-            "nom": "gruyère ou emmental râpé",
-            "quantite": "280g"
-          },
-          {
-            "nom": "parmesan râpé",
-            "quantite": "190g"
-          },
-          {
-            "nom": "bûche de chèvre",
-            "quantite": "200g"
-          },
-          {
-            "nom": "yaourt nature",
-            "quantite": "2"
-          },
-          {
-            "nom": "œufs",
-            "quantite": "15"
-          },
-          {
-            "nom": "mayonnaise légère",
-            "quantite": "1 petit pot"
-          }
-        ]
-      },
-      {
-        "rayon": "Épicerie & conserves",
-        "items": [
-          {
-            "nom": "pâtes fraîches",
-            "quantite": "400g"
-          },
-          {
-            "nom": "tagliatelles ou pâtes longues",
-            "quantite": "400g"
-          },
-          {
-            "nom": "lentilles vertes en boîte",
-            "quantite": "2 boîtes (2x400g)"
-          },
-          {
-            "nom": "lentilles vertes du Puy (sèches)",
-            "quantite": "300g"
-          },
-          {
-            "nom": "pois cassés",
-            "quantite": "300g"
-          },
-          {
-            "nom": "polenta",
-            "quantite": "200g"
-          },
-          {
-            "nom": "tortillas de blé grandes",
-            "quantite": "4"
-          },
-          {
-            "nom": "galettes de sarrasin prêtes à l'emploi",
-            "quantite": "8"
-          },
-          {
-            "nom": "tomates concassées en boîte",
-            "quantite": "1 boîte (400g)"
-          },
-          {
-            "nom": "tomates séchées à l'huile",
-            "quantite": "80g"
-          },
-          {
-            "nom": "olives noires dénoyautées",
-            "quantite": "80g"
-          },
-          {
-            "nom": "maïs en boîte",
-            "quantite": "1 boîte (200g)"
-          },
-          {
-            "nom": "chapelure",
-            "quantite": "40g"
-          },
-          {
-            "nom": "vin blanc sec",
-            "quantite": "35cl"
-          },
-          {
-            "nom": "vinaigre de vin rouge",
-            "quantite": "1 petite bouteille"
-          },
-          {
-            "nom": "vinaigre de vin blanc",
-            "quantite": "3 cuillères à soupe"
-          },
-          {
-            "nom": "vinaigre balsamique",
-            "quantite": "2 cuillères à soupe"
-          },
-          {
-            "nom": "huile d'olive",
-            "quantite": "1 bouteille (75cl)"
-          },
-          {
-            "nom": "moutarde de Dijon",
-            "quantite": "1 pot"
-          },
-          {
-            "nom": "moutarde à l'ancienne",
-            "quantite": "1 pot"
-          },
-          {
-            "nom": "miel liquide",
-            "quantite": "1 pot"
-          },
-          {
-            "nom": "bouillon de volaille (cubes ou liquide)",
-            "quantite": "2 litres"
-          },
-          {
-            "nom": "bouillon de bœuf (cubes ou liquide)",
-            "quantite": "20cl"
-          },
-          {
-            "nom": "bouillon de légumes (cubes ou liquide)",
-            "quantite": "80cl"
-          },
-          {
-            "nom": "pain de campagne",
-            "quantite": "1 miche"
-          },
-          {
-            "nom": "pain de mie ou baguette rassis",
-            "quantite": "4 tranches"
-          },
-          {
-            "nom": "noix de muscade",
-            "quantite": "1"
-          },
-          {
-            "nom": "sel, poivre",
-            "quantite": "selon stock"
           }
         ]
       }
